@@ -1,0 +1,21 @@
+# Python & Virtualenv
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+
+# Secrets & OS
+.env
+.env.*
+.DS_Store
+Thumbs.db
+
+# Giant Transformer Weights (>100MB GitHub limit — retrain via src/models/transformer/train.py)
+outputs/models/phobert_multitask/model_weights.pt
+outputs/models/phobert_vanilla/model_weights.pt
+
+# Temporary QA page renders
+reports/pdf_qa_previews/

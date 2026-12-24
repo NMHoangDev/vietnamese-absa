@@ -1,0 +1,59 @@
+{
+  "model_class": "PhoBERTMultiTaskABSA",
+  "backbone_name": "vinai/phobert-base-v2",
+  "aspects": [
+    "BATTERY",
+    "CAMERA",
+    "DESIGN",
+    "FEATURES",
+    "GENERAL",
+    "PERFORMANCE",
+    "PRICE",
+    "SCREEN",
+    "SER&ACC",
+    "STORAGE"
+  ],
+  "num_aspects": 10,
+  "mode": "vanilla",
+  "num_pool_layers": 4,
+  "dropout": 0.2,
+  "msd_samples": 5,
+  "focal_gamma": 1.0,
+  "label_smoothing": 0.02,
+  "loss_ad_weight": 0.5,
+  "loss_pol_weight": 0.5,
+  "fusion_alpha": 1.0,
+  "max_length": 128,
+  "use_word_segment": true,
+  "thresholds": [
+    0.625,
+    0.75,
+    0.325,
+    0.425,
+    0.6,
+    0.675,
+    0.725,
+    0.5,
+    0.525,
+    0.275
+  ],
+  "label_to_id": {
+    "None": 0,
+    "Negative": 1,
+    "Neutral": 2,
+    "Positive": 3
+  },
+  "id_to_label": {
+    "0": "None",
+    "1": "Negative",
+    "2": "Neutral",
+    "3": "Positive"
+  },
+  "metadata": {
+    "best_epoch": 3,
+    "raw_dev_joint_micro_f1": 0.8040780141843971,
+    "tuned_dev_joint_micro_f1": 0.808850090307044,
+    "fusion_alpha": 1.0,
+    "run_name": "phobert_vanilla"
+  }
+}

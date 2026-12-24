@@ -1,0 +1,518 @@
+{
+  "model_name": "bilstm_maxpool",
+  "split": "test",
+  "metrics": {
+    "num_samples": 2224,
+    "num_aspects": 10,
+    "aspects": [
+      "BATTERY",
+      "CAMERA",
+      "DESIGN",
+      "FEATURES",
+      "GENERAL",
+      "PERFORMANCE",
+      "PRICE",
+      "SCREEN",
+      "SER&ACC",
+      "STORAGE"
+    ],
+    "summary": {
+      "ad_micro_f1": 0.9047195013357079,
+      "ad_macro_f1": 0.8769106735561498,
+      "ad_precision": 0.902576251110453,
+      "ad_recall": 0.906872954477834,
+      "polarity_macro_f1": 0.8051674219516473,
+      "polarity_micro_f1": 0.8587923232953659,
+      "polarity_accuracy": 0.8188039274025588,
+      "polarity_e2e_macro_f1": 0.8488653634246562,
+      "polarity_e2e_accuracy": 0.9028871391076115,
+      "joint_micro_f1": 0.8168596022558623,
+      "joint_macro_f1": 0.7735796971695272,
+      "joint_precision": 0.8149244891915902,
+      "joint_recall": 0.8188039274025588,
+      "macro_4class_f1": 0.7297468614206932,
+      "exact_match_review_ratio": 0.4460431654676259,
+      "num_samples": 2224,
+      "polarity_oracle_macro_f1": 0.8344887801188561,
+      "polarity_oracle_accuracy": 0.8914013686402856
+    },
+    "aspect_detection": {
+      "micro_f1": 0.9047195013357079,
+      "macro_f1": 0.8769106735561498,
+      "precision": 0.902576251110453,
+      "recall": 0.906872954477834,
+      "accuracy": 0.9422661870503597,
+      "tp": 6096,
+      "fp": 658,
+      "fn": 626,
+      "tn": 14860,
+      "support": 6722,
+      "predicted": 6754,
+      "per_aspect": {
+        "BATTERY": {
+          "precision": 0.9582929194956353,
+          "recall": 0.9743589743589743,
+          "f1": 0.9662591687041564,
+          "support": 1014,
+          "predicted": 1031,
+          "tp": 988,
+          "fp": 43,
+          "fn": 26,
+          "tn": 1167
+        },
+        "CAMERA": {
+          "precision": 0.9373970345963756,
+          "recall": 0.967687074829932,
+          "f1": 0.9523012552301255,
+          "support": 588,
+          "predicted": 607,
+          "tp": 569,
+          "fp": 38,
+          "fn": 19,
+          "tn": 1598
+        },
+        "DESIGN": {
+          "precision": 0.9350282485875706,
+          "recall": 0.8316582914572864,
+          "f1": 0.8803191489361702,
+          "support": 398,
+          "predicted": 354,
+          "tp": 331,
+          "fp": 23,
+          "fn": 67,
+          "tn": 1803
+        },
+        "FEATURES": {
+          "precision": 0.8823529411764706,
+          "recall": 0.8860759493670886,
+          "f1": 0.8842105263157894,
+          "support": 711,
+          "predicted": 714,
+          "tp": 630,
+          "fp": 84,
+          "fn": 81,
+          "tn": 1429
+        },
+        "GENERAL": {
+          "precision": 0.8964757709251101,
+          "recall": 0.8841419261404779,
+          "f1": 0.8902661319722931,
+          "support": 1381,
+          "predicted": 1362,
+          "tp": 1221,
+          "fp": 141,
+          "fn": 160,
+          "tn": 702
+        },
+        "PERFORMANCE": {
+          "precision": 0.9085570469798657,
+          "recall": 0.924061433447099,
+          "f1": 0.916243654822335,
+          "support": 1172,
+          "predicted": 1192,
+          "tp": 1083,
+          "fp": 109,
+          "fn": 89,
+          "tn": 943
+        },
+        "PRICE": {
+          "precision": 0.8938640132669984,
+          "recall": 0.9472759226713533,
+          "f1": 0.9197952218430033,
+          "support": 569,
+          "predicted": 603,
+          "tp": 539,
+          "fp": 64,
+          "fn": 30,
+          "tn": 1591
+        },
+        "SCREEN": {
+          "precision": 0.8226950354609929,
+          "recall": 0.862453531598513,
+          "f1": 0.8421052631578947,
+          "support": 269,
+          "predicted": 282,
+          "tp": 232,
+          "fp": 50,
+          "fn": 37,
+          "tn": 1905
+        },
+        "SER&ACC": {
+          "precision": 0.82793867120954,
+          "recall": 0.8195615514333895,
+          "f1": 0.823728813559322,
+          "support": 593,
+          "predicted": 587,
+          "tp": 486,
+          "fp": 101,
+          "fn": 107,
+          "tn": 1530
+        },
+        "STORAGE": {
+          "precision": 0.7727272727272727,
+          "recall": 0.6296296296296297,
+          "f1": 0.6938775510204083,
+          "support": 27,
+          "predicted": 22,
+          "tp": 17,
+          "fp": 5,
+          "fn": 10,
+          "tn": 2192
+        }
+      }
+    },
+    "polarity": {
+      "macro_f1": 0.8051674219516473,
+      "micro_f1": 0.8587923232953659,
+      "accuracy": 0.8188039274025588,
+      "precision": 0.9028871391076115,
+      "recall": 0.8188039274025588,
+      "support": 6722,
+      "per_class": {
+        "Negative": {
+          "precision": 0.9060092449922958,
+          "recall": 0.7981900452488688,
+          "f1": 0.8486889583834497,
+          "support": 2210,
+          "predicted": 1947,
+          "tp": 1764,
+          "fp": 183,
+          "fn": 446
+        },
+        "Neutral": {
+          "precision": 0.6967213114754098,
+          "recall": 0.6242350061199511,
+          "f1": 0.65848934796643,
+          "support": 817,
+          "predicted": 732,
+          "tp": 510,
+          "fp": 222,
+          "fn": 307
+        },
+        "Positive": {
+          "precision": 0.945273631840796,
+          "recall": 0.8741542625169147,
+          "f1": 0.908323959505062,
+          "support": 3695,
+          "predicted": 3417,
+          "tp": 3230,
+          "fp": 187,
+          "fn": 465
+        }
+      },
+      "given_gold_aspect": {
+        "macro_f1": 0.8051674219516473,
+        "micro_f1": 0.8587923232953659,
+        "accuracy": 0.8188039274025588,
+        "precision": 0.9028871391076115,
+        "recall": 0.8188039274025588,
+        "support": 6722,
+        "per_class": {
+          "Negative": {
+            "precision": 0.9060092449922958,
+            "recall": 0.7981900452488688,
+            "f1": 0.8486889583834497,
+            "support": 2210,
+            "predicted": 1947,
+            "tp": 1764,
+            "fp": 183,
+            "fn": 446
+          },
+          "Neutral": {
+            "precision": 0.6967213114754098,
+            "recall": 0.6242350061199511,
+            "f1": 0.65848934796643,
+            "support": 817,
+            "predicted": 732,
+            "tp": 510,
+            "fp": 222,
+            "fn": 307
+          },
+          "Positive": {
+            "precision": 0.945273631840796,
+            "recall": 0.8741542625169147,
+            "f1": 0.908323959505062,
+            "support": 3695,
+            "predicted": 3417,
+            "tp": 3230,
+            "fp": 187,
+            "fn": 465
+          }
+        },
+        "missed_gold_aspects": 626,
+        "coverage": 0.906872954477834
+      },
+      "end_to_end_polarity": {
+        "macro_f1": 0.8488653634246562,
+        "micro_f1": 0.9028871391076115,
+        "accuracy": 0.9028871391076115,
+        "precision": 0.9028871391076115,
+        "recall": 0.9028871391076115,
+        "support": 6096,
+        "per_class": {
+          "Negative": {
+            "precision": 0.9060092449922958,
+            "recall": 0.9235602094240838,
+            "f1": 0.9147005444646098,
+            "support": 1910,
+            "predicted": 1947,
+            "tp": 1764,
+            "fp": 183,
+            "fn": 146
+          },
+          "Neutral": {
+            "precision": 0.6967213114754098,
+            "recall": 0.6827309236947792,
+            "f1": 0.6896551724137931,
+            "support": 747,
+            "predicted": 732,
+            "tp": 510,
+            "fp": 222,
+            "fn": 237
+          },
+          "Positive": {
+            "precision": 0.945273631840796,
+            "recall": 0.9392265193370166,
+            "f1": 0.942240373395566,
+            "support": 3439,
+            "predicted": 3417,
+            "tp": 3230,
+            "fp": 187,
+            "fn": 209
+          }
+        }
+      },
+      "oracle_given_gold_from_prob": {
+        "macro_f1": 0.8344887801188561,
+        "micro_f1": 0.8914013686402856,
+        "accuracy": 0.8914013686402856,
+        "precision": 0.8914013686402856,
+        "recall": 0.8914013686402856,
+        "support": 6722,
+        "per_class": {
+          "Negative": {
+            "precision": 0.8932509925011027,
+            "recall": 0.916289592760181,
+            "f1": 0.9046236318963592,
+            "support": 2210,
+            "predicted": 2267,
+            "tp": 2025,
+            "fp": 242,
+            "fn": 185
+          },
+          "Neutral": {
+            "precision": 0.6767676767676768,
+            "recall": 0.6560587515299877,
+            "f1": 0.6662523306401491,
+            "support": 817,
+            "predicted": 792,
+            "tp": 536,
+            "fp": 256,
+            "fn": 281
+          },
+          "Positive": {
+            "precision": 0.9366639366639367,
+            "recall": 0.9285520974289581,
+            "f1": 0.9325903778200598,
+            "support": 3695,
+            "predicted": 3663,
+            "tp": 3431,
+            "fp": 232,
+            "fn": 264
+          }
+        }
+      }
+    },
+    "joint_absa": {
+      "micro_f1": 0.8168596022558623,
+      "macro_f1": 0.7735796971695272,
+      "precision": 0.8149244891915902,
+      "recall": 0.8188039274025588,
+      "macro_4class_f1": 0.7297468614206932,
+      "exact_match_review_ratio": 0.4460431654676259,
+      "tp": 5504,
+      "fp": 1250,
+      "fn": 1218,
+      "gold_tuples": 6722,
+      "pred_tuples": 6754
+    },
+    "per_aspect_joint": {
+      "BATTERY": {
+        "f1": 0.8430317848410758,
+        "precision": 0.8360814742967992,
+        "recall": 0.8500986193293886,
+        "support": 1014,
+        "predicted": 1031,
+        "tp": 862,
+        "fp": 169,
+        "fn": 152,
+        "f1_4class_macro": 0.8076178824304845
+      },
+      "CAMERA": {
+        "f1": 0.8652719665271966,
+        "precision": 0.8517298187808896,
+        "recall": 0.8792517006802721,
+        "support": 588,
+        "predicted": 607,
+        "tp": 517,
+        "fp": 90,
+        "fn": 71,
+        "f1_4class_macro": 0.8534107147917026
+      },
+      "DESIGN": {
+        "f1": 0.824468085106383,
+        "precision": 0.8757062146892656,
+        "recall": 0.7788944723618091,
+        "support": 398,
+        "predicted": 354,
+        "tp": 310,
+        "fp": 44,
+        "fn": 88,
+        "f1_4class_macro": 0.7461971992670877
+      },
+      "FEATURES": {
+        "f1": 0.7873684210526316,
+        "precision": 0.7857142857142857,
+        "recall": 0.7890295358649789,
+        "support": 711,
+        "predicted": 714,
+        "tp": 561,
+        "fp": 153,
+        "fn": 150,
+        "f1_4class_macro": 0.7406100120753594
+      },
+      "GENERAL": {
+        "f1": 0.8530805687203792,
+        "precision": 0.8590308370044053,
+        "recall": 0.8472121650977552,
+        "support": 1381,
+        "predicted": 1362,
+        "tp": 1170,
+        "fp": 192,
+        "fn": 211,
+        "f1_4class_macro": 0.7751466161150893
+      },
+      "PERFORMANCE": {
+        "f1": 0.8164128595600677,
+        "precision": 0.8095637583892618,
+        "recall": 0.8233788395904437,
+        "support": 1172,
+        "predicted": 1192,
+        "tp": 965,
+        "fp": 227,
+        "fn": 207,
+        "f1_4class_macro": 0.7660931437290298
+      },
+      "PRICE": {
+        "f1": 0.7610921501706485,
+        "precision": 0.7396351575456053,
+        "recall": 0.7838312829525483,
+        "support": 569,
+        "predicted": 603,
+        "tp": 446,
+        "fp": 157,
+        "fn": 123,
+        "f1_4class_macro": 0.7878234274951986
+      },
+      "SCREEN": {
+        "f1": 0.7767695099818511,
+        "precision": 0.7588652482269503,
+        "recall": 0.7955390334572491,
+        "support": 269,
+        "predicted": 282,
+        "tp": 214,
+        "fp": 68,
+        "fn": 55,
+        "f1_4class_macro": 0.7421722399009518
+      },
+      "SER&ACC": {
+        "f1": 0.759322033898305,
+        "precision": 0.7632027257240205,
+        "recall": 0.7554806070826307,
+        "support": 593,
+        "predicted": 587,
+        "tp": 448,
+        "fp": 139,
+        "fn": 145,
+        "f1_4class_macro": 0.6409381565599922
+      },
+      "STORAGE": {
+        "f1": 0.44897959183673464,
+        "precision": 0.5,
+        "recall": 0.4074074074074074,
+        "support": 27,
+        "predicted": 22,
+        "tp": 11,
+        "fp": 11,
+        "fn": 16,
+        "f1_4class_macro": 0.4374592218420361
+      }
+    },
+    "confusion_matrix_4class": [
+      [
+        14860,
+        311,
+        67,
+        280
+      ],
+      [
+        300,
+        1764,
+        89,
+        57
+      ],
+      [
+        70,
+        107,
+        510,
+        130
+      ],
+      [
+        256,
+        76,
+        133,
+        3230
+      ]
+    ],
+    "confusion_matrix_labels": [
+      "None",
+      "Negative",
+      "Neutral",
+      "Positive"
+    ]
+  },
+  "extra": {
+    "inference_time_ms_per_sample": 3.332334217627491,
+    "tier": "Tier 2 (BiLSTM+Attn)",
+    "source_extra": {
+      "model_type": "bilstm_maxpool",
+      "tier": "tier2_bilstm",
+      "best_epoch": 20,
+      "train_time_sec": 1594.97,
+      "num_parameters": 3522008,
+      "device": "cuda",
+      "embedding_init": {
+        "method": "gensim_fasttext",
+        "embed_dim": 200,
+        "epochs": 15,
+        "window": 5,
+        "matched_tokens": 4351,
+        "vocab_size": 4353,
+        "coverage": 1.0
+      },
+      "ensemble_beta": 0.5,
+      "none_thresholds": {
+        "BATTERY": 0.3,
+        "CAMERA": 0.48,
+        "DESIGN": 0.64,
+        "FEATURES": 0.44,
+        "GENERAL": 0.58,
+        "PERFORMANCE": 0.26,
+        "PRICE": 0.26,
+        "SCREEN": 0.36,
+        "SER&ACC": 0.36,
+        "STORAGE": 0.38
+      }
+    }
+  }
+}

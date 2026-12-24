@@ -1,0 +1,41 @@
+"""Vietnamese Aspect-Based Sentiment Analysis (UIT-ViSFD) pure-NLP package."""
+
+from src.config import (
+    ASPECTS,
+    ASPECT_TO_ID,
+    DATA_PROCESSED_DIR,
+    DATA_RAW_DIR,
+    FIGURES_DIR,
+    ID_TO_ASPECT,
+    ID_TO_LABEL,
+    LABEL_TO_ID,
+    METRICS_DIR,
+    MODELS_DIR,
+    NUM_ASPECTS,
+    NUM_LABELS,
+    OUTPUTS_DIR,
+    POLARITY_LABELS,
+    PREDICTIONS_DIR,
+    PROJECT_ROOT,
+    SEED,
+)
+
+__all__ = [
+    "PROJECT_ROOT",
+    "DATA_RAW_DIR",
+    "DATA_PROCESSED_DIR",
+    "OUTPUTS_DIR",
+    "MODELS_DIR",
+    "PREDICTIONS_DIR",
+    "METRICS_DIR",
+    "FIGURES_DIR",
+    "ASPECTS",
+    "ASPECT_TO_ID",
+    "ID_TO_ASPECT",
+    "NUM_ASPECTS",
+    "LABEL_TO_ID",
+    "ID_TO_LABEL",
+    "NUM_LABELS",
+    "POLARITY_LABELS",
+    "SEED",
+]

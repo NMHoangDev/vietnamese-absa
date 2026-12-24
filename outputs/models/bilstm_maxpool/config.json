@@ -1,0 +1,48 @@
+{
+  "model_type": "bilstm_maxpool",
+  "vocab_size": 4353,
+  "embed_dim": 200,
+  "char_vocab_size": 157,
+  "use_char_cnn": true,
+  "char_embed_dim": 32,
+  "char_kernel_sizes": [
+    2,
+    3,
+    4
+  ],
+  "char_num_filters": 32,
+  "hidden_dim": 192,
+  "num_layers": 2,
+  "dropout": 0.35,
+  "emb_dropout": 0.25,
+  "word_token_dropout": 0.05,
+  "head_hidden_dim": 128,
+  "num_ms_dropout": 5,
+  "max_len": 128,
+  "max_word_len": 16,
+  "aspects": [
+    "BATTERY",
+    "CAMERA",
+    "DESIGN",
+    "FEATURES",
+    "GENERAL",
+    "PERFORMANCE",
+    "PRICE",
+    "SCREEN",
+    "SER&ACC",
+    "STORAGE"
+  ],
+  "none_thresholds": [
+    0.3,
+    0.48,
+    0.64,
+    0.44,
+    0.58,
+    0.26,
+    0.26,
+    0.36,
+    0.36,
+    0.38
+  ],
+  "ensemble_beta": 0.5
+}

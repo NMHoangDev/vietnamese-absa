@@ -1,0 +1,32 @@
+{
+  "study": "Tier-2 Architecture Ablation (BiLSTM+MaxMeanPool vs BiLSTM+SelfAttention+AspectAttention)",
+  "bilstm_maxpool": {
+    "ad_micro_f1": 0.9047195013357079,
+    "ad_macro_f1": 0.8769106735561498,
+    "polarity_macro_f1": 0.8051674219516473,
+    "joint_micro_f1": 0.8168596022558623,
+    "joint_macro_f1": 0.7735796971695272,
+    "exact_match_review_ratio": 0.4460431654676259,
+    "num_parameters": 3522008,
+    "train_time_sec": 1594.97,
+    "inference_time_ms_per_sample": 3.3323
+  },
+  "bilstm_attention": {
+    "ad_micro_f1": 0.9055274168685311,
+    "ad_macro_f1": 0.8772374855065032,
+    "polarity_macro_f1": 0.8092656312366496,
+    "joint_micro_f1": 0.8190560082213902,
+    "joint_macro_f1": 0.7898935635606507,
+    "exact_match_review_ratio": 0.44919064748201437,
+    "num_parameters": 3986520,
+    "train_time_sec": 2301.04,
+    "inference_time_ms_per_sample": 9.3701
+  },
+  "delta_attention_minus_maxpool": {
+    "ad_micro_f1": 0.00081,
+    "ad_macro_f1": 0.00033,
+    "polarity_macro_f1": 0.0041,
+    "joint_micro_f1": 0.0022,
+    "joint_macro_f1": 0.01631
+  }
+}

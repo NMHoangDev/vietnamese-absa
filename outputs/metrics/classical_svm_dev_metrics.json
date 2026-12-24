@@ -1,0 +1,3075 @@
+{
+  "model_name": "classical_svm",
+  "split": "dev",
+  "metrics": {
+    "num_samples": 1112,
+    "num_aspects": 10,
+    "aspects": [
+      "BATTERY",
+      "CAMERA",
+      "DESIGN",
+      "FEATURES",
+      "GENERAL",
+      "PERFORMANCE",
+      "PRICE",
+      "SCREEN",
+      "SER&ACC",
+      "STORAGE"
+    ],
+    "summary": {
+      "ad_micro_f1": 0.8857142857142857,
+      "ad_macro_f1": 0.8500881601767842,
+      "ad_precision": 0.8572234762979684,
+      "ad_recall": 0.9161640530759951,
+      "polarity_macro_f1": 0.7307770479208594,
+      "polarity_micro_f1": 0.8246773685867171,
+      "polarity_accuracy": 0.7901085645355851,
+      "polarity_e2e_macro_f1": 0.7696194722280287,
+      "polarity_e2e_accuracy": 0.8624094799210007,
+      "joint_micro_f1": 0.7638483965014579,
+      "joint_macro_f1": 0.7225540317228265,
+      "joint_precision": 0.7392776523702032,
+      "joint_recall": 0.7901085645355851,
+      "macro_4class_f1": 0.6184242352755625,
+      "exact_match_review_ratio": 0.3489208633093525,
+      "num_samples": 1112,
+      "polarity_oracle_macro_f1": 0.7676816971877392,
+      "polarity_oracle_accuracy": 0.8597708082026538
+    },
+    "aspect_detection": {
+      "micro_f1": 0.8857142857142857,
+      "macro_f1": 0.8500881601767842,
+      "precision": 0.8572234762979684,
+      "recall": 0.9161640530759951,
+      "accuracy": 0.9294964028776979,
+      "tp": 3038,
+      "fp": 506,
+      "fn": 278,
+      "tn": 7298,
+      "support": 3316,
+      "predicted": 3544,
+      "per_aspect": {
+        "BATTERY": {
+          "precision": 0.9579349904397706,
+          "recall": 0.9940476190476191,
+          "f1": 0.9756572541382669,
+          "support": 504,
+          "predicted": 523,
+          "tp": 501,
+          "fp": 22,
+          "fn": 3,
+          "tn": 586
+        },
+        "CAMERA": {
+          "precision": 0.9261744966442953,
+          "recall": 0.9324324324324325,
+          "f1": 0.9292929292929293,
+          "support": 296,
+          "predicted": 298,
+          "tp": 276,
+          "fp": 22,
+          "fn": 20,
+          "tn": 794
+        },
+        "DESIGN": {
+          "precision": 0.8210526315789474,
+          "recall": 0.8342245989304813,
+          "f1": 0.8275862068965517,
+          "support": 187,
+          "predicted": 190,
+          "tp": 156,
+          "fp": 34,
+          "fn": 31,
+          "tn": 891
+        },
+        "FEATURES": {
+          "precision": 0.8602409638554217,
+          "recall": 0.937007874015748,
+          "f1": 0.8969849246231156,
+          "support": 381,
+          "predicted": 415,
+          "tp": 357,
+          "fp": 58,
+          "fn": 24,
+          "tn": 673
+        },
+        "GENERAL": {
+          "precision": 0.8084291187739464,
+          "recall": 0.918722786647315,
+          "f1": 0.860054347826087,
+          "support": 689,
+          "predicted": 783,
+          "tp": 633,
+          "fp": 150,
+          "fn": 56,
+          "tn": 273
+        },
+        "PERFORMANCE": {
+          "precision": 0.8690671031096563,
+          "recall": 0.9123711340206185,
+          "f1": 0.8901927912824812,
+          "support": 582,
+          "predicted": 611,
+          "tp": 531,
+          "fp": 80,
+          "fn": 51,
+          "tn": 450
+        },
+        "PRICE": {
+          "precision": 0.8529411764705882,
+          "recall": 0.9206349206349206,
+          "f1": 0.8854961832061068,
+          "support": 252,
+          "predicted": 272,
+          "tp": 232,
+          "fp": 40,
+          "fn": 20,
+          "tn": 820
+        },
+        "SCREEN": {
+          "precision": 0.7734375,
+          "recall": 0.8181818181818182,
+          "f1": 0.7951807228915662,
+          "support": 121,
+          "predicted": 128,
+          "tp": 99,
+          "fp": 29,
+          "fn": 22,
+          "tn": 962
+        },
+        "SER&ACC": {
+          "precision": 0.7941176470588235,
+          "recall": 0.8379310344827586,
+          "f1": 0.8154362416107384,
+          "support": 290,
+          "predicted": 306,
+          "tp": 243,
+          "fp": 63,
+          "fn": 47,
+          "tn": 759
+        },
+        "STORAGE": {
+          "precision": 0.5555555555555556,
+          "recall": 0.7142857142857143,
+          "f1": 0.6250000000000001,
+          "support": 14,
+          "predicted": 18,
+          "tp": 10,
+          "fp": 8,
+          "fn": 4,
+          "tn": 1090
+        }
+      }
+    },
+    "polarity": {
+      "macro_f1": 0.7307770479208594,
+      "micro_f1": 0.8246773685867171,
+      "accuracy": 0.7901085645355851,
+      "precision": 0.8624094799210007,
+      "recall": 0.7901085645355851,
+      "support": 3316,
+      "per_class": {
+        "Negative": {
+          "precision": 0.8293478260869566,
+          "recall": 0.7546983184965381,
+          "f1": 0.7902641118591403,
+          "support": 1011,
+          "predicted": 920,
+          "tp": 763,
+          "fp": 157,
+          "fn": 248
+        },
+        "Neutral": {
+          "precision": 0.7696335078534031,
+          "recall": 0.3858267716535433,
+          "f1": 0.513986013986014,
+          "support": 381,
+          "predicted": 191,
+          "tp": 147,
+          "fp": 44,
+          "fn": 234
+        },
+        "Positive": {
+          "precision": 0.8873897249610794,
+          "recall": 0.8887733887733887,
+          "f1": 0.888081017917424,
+          "support": 1924,
+          "predicted": 1927,
+          "tp": 1710,
+          "fp": 217,
+          "fn": 214
+        }
+      },
+      "given_gold_aspect": {
+        "macro_f1": 0.7307770479208594,
+        "micro_f1": 0.8246773685867171,
+        "accuracy": 0.7901085645355851,
+        "precision": 0.8624094799210007,
+        "recall": 0.7901085645355851,
+        "support": 3316,
+        "per_class": {
+          "Negative": {
+            "precision": 0.8293478260869566,
+            "recall": 0.7546983184965381,
+            "f1": 0.7902641118591403,
+            "support": 1011,
+            "predicted": 920,
+            "tp": 763,
+            "fp": 157,
+            "fn": 248
+          },
+          "Neutral": {
+            "precision": 0.7696335078534031,
+            "recall": 0.3858267716535433,
+            "f1": 0.513986013986014,
+            "support": 381,
+            "predicted": 191,
+            "tp": 147,
+            "fp": 44,
+            "fn": 234
+          },
+          "Positive": {
+            "precision": 0.8873897249610794,
+            "recall": 0.8887733887733887,
+            "f1": 0.888081017917424,
+            "support": 1924,
+            "predicted": 1927,
+            "tp": 1710,
+            "fp": 217,
+            "fn": 214
+          }
+        },
+        "missed_gold_aspects": 278,
+        "coverage": 0.9161640530759951
+      },
+      "end_to_end_polarity": {
+        "macro_f1": 0.7696194722280287,
+        "micro_f1": 0.8624094799210007,
+        "accuracy": 0.8624094799210007,
+        "precision": 0.8624094799210007,
+        "recall": 0.8624094799210007,
+        "support": 3038,
+        "per_class": {
+          "Negative": {
+            "precision": 0.8293478260869566,
+            "recall": 0.8690205011389521,
+            "f1": 0.8487208008898777,
+            "support": 878,
+            "predicted": 920,
+            "tp": 763,
+            "fp": 157,
+            "fn": 115
+          },
+          "Neutral": {
+            "precision": 0.7696335078534031,
+            "recall": 0.4224137931034483,
+            "f1": 0.5454545454545454,
+            "support": 348,
+            "predicted": 191,
+            "tp": 147,
+            "fp": 44,
+            "fn": 201
+          },
+          "Positive": {
+            "precision": 0.8873897249610794,
+            "recall": 0.9437086092715232,
+            "f1": 0.9146830703396631,
+            "support": 1812,
+            "predicted": 1927,
+            "tp": 1710,
+            "fp": 217,
+            "fn": 102
+          }
+        }
+      },
+      "oracle_given_gold_from_prob": {
+        "macro_f1": 0.7676816971877392,
+        "micro_f1": 0.8597708082026538,
+        "accuracy": 0.8597708082026538,
+        "precision": 0.8597708082026538,
+        "recall": 0.8597708082026538,
+        "support": 3316,
+        "per_class": {
+          "Negative": {
+            "precision": 0.8325493885230479,
+            "recall": 0.8753709198813057,
+            "f1": 0.8534233365477337,
+            "support": 1011,
+            "predicted": 1063,
+            "tp": 885,
+            "fp": 178,
+            "fn": 126
+          },
+          "Neutral": {
+            "precision": 0.7707317073170732,
+            "recall": 0.4146981627296588,
+            "f1": 0.5392491467576792,
+            "support": 381,
+            "predicted": 205,
+            "tp": 158,
+            "fp": 47,
+            "fn": 223
+          },
+          "Positive": {
+            "precision": 0.8828125,
+            "recall": 0.9397089397089398,
+            "f1": 0.9103726082578046,
+            "support": 1924,
+            "predicted": 2048,
+            "tp": 1808,
+            "fp": 240,
+            "fn": 116
+          }
+        }
+      }
+    },
+    "joint_absa": {
+      "micro_f1": 0.7638483965014579,
+      "macro_f1": 0.7225540317228265,
+      "precision": 0.7392776523702032,
+      "recall": 0.7901085645355851,
+      "macro_4class_f1": 0.6184242352755625,
+      "exact_match_review_ratio": 0.3489208633093525,
+      "tp": 2620,
+      "fp": 924,
+      "fn": 696,
+      "gold_tuples": 3316,
+      "pred_tuples": 3544
+    },
+    "per_aspect_joint": {
+      "BATTERY": {
+        "f1": 0.815968841285297,
+        "precision": 0.8011472275334608,
+        "recall": 0.8313492063492064,
+        "support": 504,
+        "predicted": 523,
+        "tp": 419,
+        "fp": 104,
+        "fn": 85,
+        "f1_4class_macro": 0.7136978025531961
+      },
+      "CAMERA": {
+        "f1": 0.7575757575757576,
+        "precision": 0.7550335570469798,
+        "recall": 0.7601351351351351,
+        "support": 296,
+        "predicted": 298,
+        "tp": 225,
+        "fp": 73,
+        "fn": 71,
+        "f1_4class_macro": 0.7060716511925461
+      },
+      "DESIGN": {
+        "f1": 0.7214854111405835,
+        "precision": 0.7157894736842105,
+        "recall": 0.7272727272727273,
+        "support": 187,
+        "predicted": 190,
+        "tp": 136,
+        "fp": 54,
+        "fn": 51,
+        "f1_4class_macro": 0.5608692099503909
+      },
+      "FEATURES": {
+        "f1": 0.7688442211055277,
+        "precision": 0.7373493975903614,
+        "recall": 0.8031496062992126,
+        "support": 381,
+        "predicted": 415,
+        "tp": 306,
+        "fp": 109,
+        "fn": 75,
+        "f1_4class_macro": 0.645240476991814
+      },
+      "GENERAL": {
+        "f1": 0.8057065217391304,
+        "precision": 0.7573435504469987,
+        "recall": 0.8606676342525399,
+        "support": 689,
+        "predicted": 783,
+        "tp": 593,
+        "fp": 190,
+        "fn": 96,
+        "f1_4class_macro": 0.632166670234171
+      },
+      "PERFORMANCE": {
+        "f1": 0.740989103101425,
+        "precision": 0.723404255319149,
+        "recall": 0.7594501718213058,
+        "support": 582,
+        "predicted": 611,
+        "tp": 442,
+        "fp": 169,
+        "fn": 140,
+        "f1_4class_macro": 0.605784578771098
+      },
+      "PRICE": {
+        "f1": 0.7328244274809159,
+        "precision": 0.7058823529411765,
+        "recall": 0.7619047619047619,
+        "support": 252,
+        "predicted": 272,
+        "tp": 192,
+        "fp": 80,
+        "fn": 60,
+        "f1_4class_macro": 0.7491439106649884
+      },
+      "SCREEN": {
+        "f1": 0.6506024096385542,
+        "precision": 0.6328125,
+        "recall": 0.6694214876033058,
+        "support": 121,
+        "predicted": 128,
+        "tp": 81,
+        "fp": 47,
+        "fn": 40,
+        "f1_4class_macro": 0.5835740657022302
+      },
+      "SER&ACC": {
+        "f1": 0.7315436241610738,
+        "precision": 0.7124183006535948,
+        "recall": 0.7517241379310344,
+        "support": 290,
+        "predicted": 306,
+        "tp": 218,
+        "fp": 88,
+        "fn": 72,
+        "f1_4class_macro": 0.5723959331672097
+      },
+      "STORAGE": {
+        "f1": 0.5,
+        "precision": 0.4444444444444444,
+        "recall": 0.5714285714285714,
+        "support": 14,
+        "predicted": 18,
+        "tp": 8,
+        "fp": 10,
+        "fn": 6,
+        "f1_4class_macro": 0.41529805352798055
+      }
+    },
+    "confusion_matrix_4class": [
+      [
+        7298,
+        210,
+        27,
+        269
+      ],
+      [
+        133,
+        763,
+        14,
+        101
+      ],
+      [
+        33,
+        85,
+        147,
+        116
+      ],
+      [
+        112,
+        72,
+        30,
+        1710
+      ]
+    ],
+    "confusion_matrix_labels": [
+      "None",
+      "Negative",
+      "Neutral",
+      "Positive"
+    ]
+  },
+  "extra": {
+    "tier": "Tier 1 - Classical Pure-NLP",
+    "model_type": "svm_2stage",
+    "metadata": {
+      "model_type": "svm_2stage",
+      "aspects": [
+        "BATTERY",
+        "CAMERA",
+        "DESIGN",
+        "FEATURES",
+        "GENERAL",
+        "PERFORMANCE",
+        "PRICE",
+        "SCREEN",
+        "SER&ACC",
+        "STORAGE"
+      ],
+      "text_field": "text_segmented",
+      "n_features": 48542,
+      "hyperparams": {
+        "C_ad": 0.5,
+        "C_pol": 1.0,
+        "ad_class_weight": null,
+        "pol_class_weight": "balanced",
+        "direct_class_weight": null,
+        "calibration_cv": 3,
+        "random_state": 42
+      },
+      "feature_config": {
+        "use_word_ngram": true,
+        "use_char_ngram": true,
+        "use_lexicon": true,
+        "max_word_features": 45000,
+        "max_char_features": 75000,
+        "word_min_df": 2,
+        "char_min_df": 3,
+        "lexicon_weight": 0.35
+      },
+      "thresholds": {
+        "BATTERY": 0.33,
+        "CAMERA": 0.54,
+        "DESIGN": 0.33,
+        "FEATURES": 0.24,
+        "GENERAL": 0.44,
+        "PERFORMANCE": 0.41,
+        "PRICE": 0.33,
+        "SCREEN": 0.32,
+        "SER&ACC": 0.23,
+        "STORAGE": 0.14
+      }
+    },
+    "train_time_sec": 407.46,
+    "inference_time_ms_per_sample_dev": 3.541,
+    "inference_time_ms_per_sample_test": 3.1322,
+    "tuning_history": {
+      "stage1": [
+        {
+          "C_ad": 0.25,
+          "ad_class_weight": null,
+          "ad_micro_f1": 0.8836,
+          "ad_macro_f1": 0.8486,
+          "objective": 0.86611,
+          "elapsed_sec": 43.75
+        },
+        {
+          "C_ad": 0.5,
+          "ad_class_weight": null,
+          "ad_micro_f1": 0.8857,
+          "ad_macro_f1": 0.8501,
+          "objective": 0.8679,
+          "elapsed_sec": 45.19
+        },
+        {
+          "C_ad": 1.0,
+          "ad_class_weight": null,
+          "ad_micro_f1": 0.8837,
+          "ad_macro_f1": 0.8481,
+          "objective": 0.86591,
+          "elapsed_sec": 40.88
+        },
+        {
+          "C_ad": 0.25,
+          "ad_class_weight": "balanced",
+          "ad_micro_f1": 0.8827,
+          "ad_macro_f1": 0.845,
+          "objective": 0.86386,
+          "elapsed_sec": 35.31
+        },
+        {
+          "C_ad": 0.5,
+          "ad_class_weight": "balanced",
+          "ad_micro_f1": 0.8848,
+          "ad_macro_f1": 0.8478,
+          "objective": 0.86633,
+          "elapsed_sec": 42.97
+        },
+        {
+          "C_ad": 1.0,
+          "ad_class_weight": "balanced",
+          "ad_micro_f1": 0.8843,
+          "ad_macro_f1": 0.8489,
+          "objective": 0.86662,
+          "elapsed_sec": 50.9
+        }
+      ],
+      "stage2": [
+        {
+          "C_pol": 0.1,
+          "polarity_macro_f1": 0.7209,
+          "joint_micro_f1": 0.7574,
+          "joint_macro_f1": 0.7175,
+          "objective": 0.7363,
+          "elapsed_sec": 30.43
+        },
+        {
+          "C_pol": 0.25,
+          "polarity_macro_f1": 0.7288,
+          "joint_micro_f1": 0.763,
+          "joint_macro_f1": 0.7216,
+          "objective": 0.74203,
+          "elapsed_sec": 26.02
+        },
+        {
+          "C_pol": 0.5,
+          "polarity_macro_f1": 0.7278,
+          "joint_micro_f1": 0.763,
+          "joint_macro_f1": 0.7216,
+          "objective": 0.74178,
+          "elapsed_sec": 27.0
+        },
+        {
+          "C_pol": 1.0,
+          "polarity_macro_f1": 0.7308,
+          "joint_micro_f1": 0.7638,
+          "joint_macro_f1": 0.7226,
+          "objective": 0.74319,
+          "elapsed_sec": 34.54
+        }
+      ],
+      "best": {
+        "C_ad": 0.5,
+        "ad_class_weight": null,
+        "C_pol": 1.0,
+        "pol_class_weight": "balanced"
+      }
+    },
+    "sample_explanations": [
+      {
+        "text": "pin trâu , màn_hình đẹp nhưng camera chụp đêm quá tệ",
+        "model_type": "svm_2stage",
+        "text_field": "text_segmented",
+        "predictions": {
+          "BATTERY": {
+            "label": "Positive",
+            "label_id": 3,
+            "confidence": 0.918790340423584,
+            "probs": [
+              0.0011955868685618043,
+              0.042525675147771835,
+              0.037488389760255814,
+              0.918790340423584
+            ]
+          },
+          "CAMERA": {
+            "label": "Neutral",
+            "label_id": 2,
+            "confidence": 0.3894117474555969,
+            "probs": [
+              5.99820396018913e-06,
+              0.2879808247089386,
+              0.3894117474555969,
+              0.32260140776634216
+            ]
+          },
+          "DESIGN": {
+            "label": "None",
+            "label_id": 0,
+            "confidence": 0.920885443687439,
+            "probs": [
+              0.920885443687439,
+              0.02259526401758194,
+              0.0031761047430336475,
+              0.053343191742897034
+            ]
+          },
+          "FEATURES": {
+            "label": "None",
+            "label_id": 0,
+            "confidence": 0.9796793460845947,
+            "probs": [
+              0.9796793460845947,
+              0.0161159485578537,
+              0.0016653269995003939,
+              0.0025393767282366753
+            ]
+          },
+          "GENERAL": {
+            "label": "None",
+            "label_id": 0,
+            "confidence": 0.8399888873100281,
+            "probs": [
+              0.8399888873100281,
+              0.01983296126127243,
+              0.006014211103320122,
+              0.13416391611099243
+            ]
+          },
+          "PERFORMANCE": {
+            "label": "None",
+            "label_id": 0,
+            "confidence": 0.951637864112854,
+            "probs": [
+              0.951637864112854,
+              0.017201324924826622,
+              0.003509178990498185,
+              0.02765161357820034
+            ]
+          },
+          "PRICE": {
+            "label": "None",
+            "label_id": 0,
+            "confidence": 0.9924567341804504,
+            "probs": [
+              0.9924567341804504,
+              0.00030657206661999226,
+              0.005417152773588896,
+              0.0018195246811956167
+            ]
+          },
+          "SCREEN": {
+            "label": "Positive",
+            "label_id": 3,
+            "confidence": 0.8544903993606567,
+            "probs": [
+              0.03671593591570854,
+              0.0216150414198637,
+              0.08717861026525497,
+              0.8544903993606567
+            ]
+          },
+          "SER&ACC": {
+            "label": "None",
+            "label_id": 0,
+            "confidence": 0.9919954538345337,
+            "probs": [
+              0.9919954538345337,
+              0.002804611111059785,
+              0.00104051292873919,
+              0.0041594114154577255
+            ]
+          },
+          "STORAGE": {
+            "label": "None",
+            "label_id": 0,
+            "confidence": 0.9989896416664124,
+            "probs": [
+              0.9989896416664124,
+              0.00010093914897879586,
+              0.0002114389353664592,
+              0.000697982672136277
+            ]
+          }
+        },
+        "detected_aspects": [
+          "BATTERY",
+          "CAMERA",
+          "SCREEN"
+        ],
+        "explanations": {
+          "BATTERY": {
+            "label": "Positive",
+            "label_id": 3,
+            "confidence": 0.918790340423584,
+            "threshold": 0.33,
+            "top_features": [
+              {
+                "feature": "aspect_cue_BATTERY",
+                "raw_feature": "lexicon__aspect_cue_BATTERY",
+                "group": "lexicon",
+                "weight": 1.17331,
+                "ad_weight": 1.16391,
+                "polarity_weight": 0.0094,
+                "value": 0.14991
+              },
+              {
+                "feature": "num_aspect_cues_active",
+                "raw_feature": "lexicon__num_aspect_cues_active",
+                "group": "lexicon",
+                "weight": 0.27709,
+                "ad_weight": 0.26316,
+                "polarity_weight": 0.01393,
+                "value": 0.105
+              },
+              {
+                "feature": "pin trâu",
+                "raw_feature": "word__pin trâu",
+                "group": "word",
+                "weight": 0.25764,
+                "ad_weight": -0.02808,
+                "polarity_weight": 0.28572,
+                "value": 0.15606
+              },
+              {
+                "feature": "pin",
+                "raw_feature": "word__pin",
+                "group": "word",
+                "weight": 0.22406,
+                "ad_weight": 0.27084,
+                "polarity_weight": -0.04678,
+                "value": 0.08965
+              },
+              {
+                "feature": "trâu",
+                "raw_feature": "word__trâu",
+                "group": "word",
+                "weight": 0.2059,
+                "ad_weight": 0.02343,
+                "polarity_weight": 0.18247,
+                "value": 0.1421
+              },
+              {
+                "feature": "pos_cue_count",
+                "raw_feature": "lexicon__pos_cue_count",
+                "group": "lexicon",
+                "weight": 0.20148,
+                "ad_weight": 0.07107,
+                "polarity_weight": 0.13041,
+                "value": 0.11419
+              }
+            ],
+            "top_word_features": [
+              {
+                "feature": "pin trâu",
+                "raw_feature": "word__pin trâu",
+                "group": "word",
+                "weight": 0.25764,
+                "ad_weight": -0.02808,
+                "polarity_weight": 0.28572,
+                "value": 0.15606
+              },
+              {
+                "feature": "pin",
+                "raw_feature": "word__pin",
+                "group": "word",
+                "weight": 0.22406,
+                "ad_weight": 0.27084,
+                "polarity_weight": -0.04678,
+                "value": 0.08965
+              },
+              {
+                "feature": "trâu",
+                "raw_feature": "word__trâu",
+                "group": "word",
+                "weight": 0.2059,
+                "ad_weight": 0.02343,
+                "polarity_weight": 0.18247,
+                "value": 0.1421
+              },
+              {
+                "feature": "đẹp nhưng",
+                "raw_feature": "word__đẹp nhưng",
+                "group": "word",
+                "weight": 0.10182,
+                "ad_weight": 0.01239,
+                "polarity_weight": 0.08943,
+                "value": 0.28666
+              },
+              {
+                "feature": "trâu màn_hình",
+                "raw_feature": "word__trâu màn_hình",
+                "group": "word",
+                "weight": 0.09972,
+                "ad_weight": 0.04503,
+                "polarity_weight": 0.0547,
+                "value": 0.30435
+              },
+              {
+                "feature": "đêm",
+                "raw_feature": "word__đêm",
+                "group": "word",
+                "weight": 0.05695,
+                "ad_weight": 0.0789,
+                "polarity_weight": -0.02196,
+                "value": 0.2352
+              }
+            ],
+            "top_ad_features": [
+              {
+                "feature": "aspect_cue_BATTERY",
+                "raw_feature": "lexicon__aspect_cue_BATTERY",
+                "group": "lexicon",
+                "weight": 1.17331,
+                "ad_weight": 1.16391,
+                "polarity_weight": 0.0094,
+                "value": 0.14991
+              },
+              {
+                "feature": "pin",
+                "raw_feature": "word__pin",
+                "group": "word",
+                "weight": 0.22406,
+                "ad_weight": 0.27084,
+                "polarity_weight": -0.04678,
+                "value": 0.08965
+              },
+              {
+                "feature": "num_aspect_cues_active",
+                "raw_feature": "lexicon__num_aspect_cues_active",
+                "group": "lexicon",
+                "weight": 0.27709,
+                "ad_weight": 0.26316,
+                "polarity_weight": 0.01393,
+                "value": 0.105
+              },
+              {
+                "feature": " pi",
+                "raw_feature": "char__ pi",
+                "group": "char",
+                "weight": 0.11442,
+                "ad_weight": 0.133,
+                "polarity_weight": -0.01858,
+                "value": 0.06753
+              },
+              {
+                "feature": " pin",
+                "raw_feature": "char__ pin",
+                "group": "char",
+                "weight": 0.10914,
+                "ad_weight": 0.12928,
+                "polarity_weight": -0.02015,
+                "value": 0.06766
+              },
+              {
+                "feature": "pin",
+                "raw_feature": "char__pin",
+                "group": "char",
+                "weight": 0.10999,
+                "ad_weight": 0.12861,
+                "polarity_weight": -0.01862,
+                "value": 0.06758
+              }
+            ],
+            "top_polarity_features": [
+              {
+                "feature": "pin trâu",
+                "raw_feature": "word__pin trâu",
+                "group": "word",
+                "weight": 0.25764,
+                "ad_weight": -0.02808,
+                "polarity_weight": 0.28572,
+                "value": 0.15606
+              },
+              {
+                "feature": "trâu",
+                "raw_feature": "word__trâu",
+                "group": "word",
+                "weight": 0.2059,
+                "ad_weight": 0.02343,
+                "polarity_weight": 0.18247,
+                "value": 0.1421
+              },
+              {
+                "feature": "pos_cue_count",
+                "raw_feature": "lexicon__pos_cue_count",
+                "group": "lexicon",
+                "weight": 0.20148,
+                "ad_weight": 0.07107,
+                "polarity_weight": 0.13041,
+                "value": 0.11419
+              },
+              {
+                "feature": "net_sentiment_ratio",
+                "raw_feature": "lexicon__net_sentiment_ratio",
+                "group": "lexicon",
+                "weight": 0.13775,
+                "ad_weight": 0.00848,
+                "polarity_weight": 0.12927,
+                "value": 0.09062
+              },
+              {
+                "feature": "đẹp nhưng",
+                "raw_feature": "word__đẹp nhưng",
+                "group": "word",
+                "weight": 0.10182,
+                "ad_weight": 0.01239,
+                "polarity_weight": 0.08943,
+                "value": 0.28666
+              },
+              {
+                "feature": "trâ",
+                "raw_feature": "char__trâ",
+                "group": "char",
+                "weight": 0.10074,
+                "ad_weight": 0.01428,
+                "polarity_weight": 0.08647,
+                "value": 0.10697
+              }
+            ]
+          },
+          "CAMERA": {
+            "label": "Neutral",
+            "label_id": 2,
+            "confidence": 0.3894117474555969,
+            "threshold": 0.54,
+            "top_features": [
+              {
+                "feature": "aspect_cue_CAMERA",
+                "raw_feature": "lexicon__aspect_cue_CAMERA",
+                "group": "lexicon",
+                "weight": 1.15004,
+                "ad_weight": 1.08944,
+                "polarity_weight": 0.06059,
+                "value": 0.19526
+              },
+              {
+                "feature": "camera",
+                "raw_feature": "word__camera",
+                "group": "word",
+                "weight": 0.23988,
+                "ad_weight": 0.22078,
+                "polarity_weight": 0.01909,
+                "value": 0.12886
+              },
+              {
+                "feature": "đẹp nhưng",
+                "raw_feature": "word__đẹp nhưng",
+                "group": "word",
+                "weight": 0.23552,
+                "ad_weight": 0.04998,
+                "polarity_weight": 0.18554,
+                "value": 0.28666
+              },
+              {
+                "feature": "num_aspect_cues_active",
+                "raw_feature": "lexicon__num_aspect_cues_active",
+                "group": "lexicon",
+                "weight": 0.18723,
+                "ad_weight": 0.16992,
+                "polarity_weight": 0.0173,
+                "value": 0.105
+              },
+              {
+                "feature": "chụp",
+                "raw_feature": "word__chụp",
+                "group": "word",
+                "weight": 0.16706,
+                "ad_weight": 0.15987,
+                "polarity_weight": 0.00719,
+                "value": 0.14062
+              },
+              {
+                "feature": "cam",
+                "raw_feature": "char__cam",
+                "group": "char",
+                "weight": 0.14429,
+                "ad_weight": 0.13106,
+                "polarity_weight": 0.01323,
+                "value": 0.09772
+              }
+            ],
+            "top_word_features": [
+              {
+                "feature": "camera",
+                "raw_feature": "word__camera",
+                "group": "word",
+                "weight": 0.23988,
+                "ad_weight": 0.22078,
+                "polarity_weight": 0.01909,
+                "value": 0.12886
+              },
+              {
+                "feature": "đẹp nhưng",
+                "raw_feature": "word__đẹp nhưng",
+                "group": "word",
+                "weight": 0.23552,
+                "ad_weight": 0.04998,
+                "polarity_weight": 0.18554,
+                "value": 0.28666
+              },
+              {
+                "feature": "chụp",
+                "raw_feature": "word__chụp",
+                "group": "word",
+                "weight": 0.16706,
+                "ad_weight": 0.15987,
+                "polarity_weight": 0.00719,
+                "value": 0.14062
+              },
+              {
+                "feature": "chụp đêm",
+                "raw_feature": "word__chụp đêm",
+                "group": "word",
+                "weight": 0.1081,
+                "ad_weight": 0.0438,
+                "polarity_weight": 0.06431,
+                "value": 0.32161
+              },
+              {
+                "feature": "nhưng camera",
+                "raw_feature": "word__nhưng camera",
+                "group": "word",
+                "weight": 0.10288,
+                "ad_weight": 0.00848,
+                "polarity_weight": 0.0944,
+                "value": 0.33028
+              },
+              {
+                "feature": "đêm",
+                "raw_feature": "word__đêm",
+                "group": "word",
+                "weight": 0.08144,
+                "ad_weight": 0.03471,
+                "polarity_weight": 0.04672,
+                "value": 0.2352
+              }
+            ],
+            "top_ad_features": [
+              {
+                "feature": "aspect_cue_CAMERA",
+                "raw_feature": "lexicon__aspect_cue_CAMERA",
+                "group": "lexicon",
+                "weight": 1.15004,
+                "ad_weight": 1.08944,
+                "polarity_weight": 0.06059,
+                "value": 0.19526
+              },
+              {
+                "feature": "camera",
+                "raw_feature": "word__camera",
+                "group": "word",
+                "weight": 0.23988,
+                "ad_weight": 0.22078,
+                "polarity_weight": 0.01909,
+                "value": 0.12886
+              },
+              {
+                "feature": "num_aspect_cues_active",
+                "raw_feature": "lexicon__num_aspect_cues_active",
+                "group": "lexicon",
+                "weight": 0.18723,
+                "ad_weight": 0.16992,
+                "polarity_weight": 0.0173,
+                "value": 0.105
+              },
+              {
+                "feature": "chụp",
+                "raw_feature": "word__chụp",
+                "group": "word",
+                "weight": 0.16706,
+                "ad_weight": 0.15987,
+                "polarity_weight": 0.00719,
+                "value": 0.14062
+              },
+              {
+                "feature": "cam",
+                "raw_feature": "char__cam",
+                "group": "char",
+                "weight": 0.14429,
+                "ad_weight": 0.13106,
+                "polarity_weight": 0.01323,
+                "value": 0.09772
+              },
+              {
+                "feature": " cam",
+                "raw_feature": "char__ cam",
+                "group": "char",
+                "weight": 0.13839,
+                "ad_weight": 0.12821,
+                "polarity_weight": 0.01019,
+                "value": 0.09776
+              }
+            ],
+            "top_polarity_features": [
+              {
+                "feature": "đẹp nhưng",
+                "raw_feature": "word__đẹp nhưng",
+                "group": "word",
+                "weight": 0.23552,
+                "ad_weight": 0.04998,
+                "polarity_weight": 0.18554,
+                "value": 0.28666
+              },
+              {
+                "feature": "màn_hình đẹp",
+                "raw_feature": "word__màn_hình đẹp",
+                "group": "word",
+                "weight": 0.07146,
+                "ad_weight": -0.0271,
+                "polarity_weight": 0.09855,
+                "value": 0.26539
+              },
+              {
+                "feature": "nhưng camera",
+                "raw_feature": "word__nhưng camera",
+                "group": "word",
+                "weight": 0.10288,
+                "ad_weight": 0.00848,
+                "polarity_weight": 0.0944,
+                "value": 0.33028
+              },
+              {
+                "feature": "chụp đêm",
+                "raw_feature": "word__chụp đêm",
+                "group": "word",
+                "weight": 0.1081,
+                "ad_weight": 0.0438,
+                "polarity_weight": 0.06431,
+                "value": 0.32161
+              },
+              {
+                "feature": "aspect_cue_CAMERA",
+                "raw_feature": "lexicon__aspect_cue_CAMERA",
+                "group": "lexicon",
+                "weight": 1.15004,
+                "ad_weight": 1.08944,
+                "polarity_weight": 0.06059,
+                "value": 0.19526
+              },
+              {
+                "feature": "đêm",
+                "raw_feature": "word__đêm",
+                "group": "word",
+                "weight": 0.08144,
+                "ad_weight": 0.03471,
+                "polarity_weight": 0.04672,
+                "value": 0.2352
+              }
+            ]
+          },
+          "SCREEN": {
+            "label": "Positive",
+            "label_id": 3,
+            "confidence": 0.8544903993606567,
+            "threshold": 0.32,
+            "top_features": [
+              {
+                "feature": "màn_hình đẹp",
+                "raw_feature": "word__màn_hình đẹp",
+                "group": "word",
+                "weight": 0.6343,
+                "ad_weight": 0.36938,
+                "polarity_weight": 0.26492,
+                "value": 0.26539
+              },
+              {
+                "feature": "aspect_cue_SCREEN",
+                "raw_feature": "lexicon__aspect_cue_SCREEN",
+                "group": "lexicon",
+                "weight": 0.45378,
+                "ad_weight": 0.49645,
+                "polarity_weight": -0.04267,
+                "value": 0.15474
+              },
+              {
+                "feature": "pos_cue_count",
+                "raw_feature": "lexicon__pos_cue_count",
+                "group": "lexicon",
+                "weight": 0.18,
+                "ad_weight": 0.06394,
+                "polarity_weight": 0.11606,
+                "value": 0.11419
+              },
+              {
+                "feature": "aspect_cue_BATTERY",
+                "raw_feature": "lexicon__aspect_cue_BATTERY",
+                "group": "lexicon",
+                "weight": 0.17038,
+                "ad_weight": 0.06243,
+                "polarity_weight": 0.10795,
+                "value": 0.14991
+              },
+              {
+                "feature": "net_sentiment_ratio",
+                "raw_feature": "lexicon__net_sentiment_ratio",
+                "group": "lexicon",
+                "weight": 0.17022,
+                "ad_weight": 0.01443,
+                "polarity_weight": 0.15578,
+                "value": 0.09062
+              },
+              {
+                "feature": "trâu màn_hình",
+                "raw_feature": "word__trâu màn_hình",
+                "group": "word",
+                "weight": 0.16819,
+                "ad_weight": 0.15235,
+                "polarity_weight": 0.01584,
+                "value": 0.30435
+              }
+            ],
+            "top_word_features": [
+              {
+                "feature": "màn_hình đẹp",
+                "raw_feature": "word__màn_hình đẹp",
+                "group": "word",
+                "weight": 0.6343,
+                "ad_weight": 0.36938,
+                "polarity_weight": 0.26492,
+                "value": 0.26539
+              },
+              {
+                "feature": "trâu màn_hình",
+                "raw_feature": "word__trâu màn_hình",
+                "group": "word",
+                "weight": 0.16819,
+                "ad_weight": 0.15235,
+                "polarity_weight": 0.01584,
+                "value": 0.30435
+              },
+              {
+                "feature": "đẹp",
+                "raw_feature": "word__đẹp",
+                "group": "word",
+                "weight": 0.16772,
+                "ad_weight": 0.08821,
+                "polarity_weight": 0.07951,
+                "value": 0.1314
+              },
+              {
+                "feature": "màn_hình",
+                "raw_feature": "word__màn_hình",
+                "group": "word",
+                "weight": 0.13621,
+                "ad_weight": 0.15208,
+                "polarity_weight": -0.01587,
+                "value": 0.14737
+              },
+              {
+                "feature": "chụp đêm",
+                "raw_feature": "word__chụp đêm",
+                "group": "word",
+                "weight": 0.03018,
+                "ad_weight": 0.00666,
+                "polarity_weight": 0.02352,
+                "value": 0.32161
+              },
+              {
+                "feature": "đẹp nhưng",
+                "raw_feature": "word__đẹp nhưng",
+                "group": "word",
+                "weight": 0.02271,
+                "ad_weight": -0.0264,
+                "polarity_weight": 0.04911,
+                "value": 0.28666
+              }
+            ],
+            "top_ad_features": [
+              {
+                "feature": "aspect_cue_SCREEN",
+                "raw_feature": "lexicon__aspect_cue_SCREEN",
+                "group": "lexicon",
+                "weight": 0.45378,
+                "ad_weight": 0.49645,
+                "polarity_weight": -0.04267,
+                "value": 0.15474
+              },
+              {
+                "feature": "màn_hình đẹp",
+                "raw_feature": "word__màn_hình đẹp",
+                "group": "word",
+                "weight": 0.6343,
+                "ad_weight": 0.36938,
+                "polarity_weight": 0.26492,
+                "value": 0.26539
+              },
+              {
+                "feature": "trâu màn_hình",
+                "raw_feature": "word__trâu màn_hình",
+                "group": "word",
+                "weight": 0.16819,
+                "ad_weight": 0.15235,
+                "polarity_weight": 0.01584,
+                "value": 0.30435
+              },
+              {
+                "feature": "màn_hình",
+                "raw_feature": "word__màn_hình",
+                "group": "word",
+                "weight": 0.13621,
+                "ad_weight": 0.15208,
+                "polarity_weight": -0.01587,
+                "value": 0.14737
+              },
+              {
+                "feature": " màn",
+                "raw_feature": "char__ màn",
+                "group": "char",
+                "weight": 0.13773,
+                "ad_weight": 0.14404,
+                "polarity_weight": -0.00631,
+                "value": 0.10685
+              },
+              {
+                "feature": "màn",
+                "raw_feature": "char__màn",
+                "group": "char",
+                "weight": 0.13479,
+                "ad_weight": 0.14014,
+                "polarity_weight": -0.00535,
+                "value": 0.10663
+              }
+            ],
+            "top_polarity_features": [
+              {
+                "feature": "màn_hình đẹp",
+                "raw_feature": "word__màn_hình đẹp",
+                "group": "word",
+                "weight": 0.6343,
+                "ad_weight": 0.36938,
+                "polarity_weight": 0.26492,
+                "value": 0.26539
+              },
+              {
+                "feature": "net_sentiment_ratio",
+                "raw_feature": "lexicon__net_sentiment_ratio",
+                "group": "lexicon",
+                "weight": 0.17022,
+                "ad_weight": 0.01443,
+                "polarity_weight": 0.15578,
+                "value": 0.09062
+              },
+              {
+                "feature": "pos_cue_count",
+                "raw_feature": "lexicon__pos_cue_count",
+                "group": "lexicon",
+                "weight": 0.18,
+                "ad_weight": 0.06394,
+                "polarity_weight": 0.11606,
+                "value": 0.11419
+              },
+              {
+                "feature": "aspect_cue_BATTERY",
+                "raw_feature": "lexicon__aspect_cue_BATTERY",
+                "group": "lexicon",
+                "weight": 0.17038,
+                "ad_weight": 0.06243,
+                "polarity_weight": 0.10795,
+                "value": 0.14991
+              },
+              {
+                "feature": "đẹp",
+                "raw_feature": "word__đẹp",
+                "group": "word",
+                "weight": 0.16772,
+                "ad_weight": 0.08821,
+                "polarity_weight": 0.07951,
+                "value": 0.1314
+              },
+              {
+                "feature": "intensifier_count",
+                "raw_feature": "lexicon__intensifier_count",
+                "group": "lexicon",
+                "weight": 0.08149,
+                "ad_weight": 0.01911,
+                "polarity_weight": 0.06238,
+                "value": 0.08959
+              }
+            ]
+          }
+        }
+      },
+      {
+        "text": "máy chạy mượt_mà , giá hợp_lý , nhân_viên tư_vấn nhiệt_tình",
+        "model_type": "svm_2stage",
+        "text_field": "text_segmented",
+        "predictions": {
+          "BATTERY": {
+            "label": "None",
+            "label_id": 0,
+            "confidence": 0.9800680875778198,
+            "probs": [
+              0.9800680875778198,
+              0.0009448251803405583,
+              0.0015573783311992884,
+              0.017429713159799576
+            ]
+          },
+          "CAMERA": {
+            "label": "None",
+            "label_id": 0,
+            "confidence": 0.9847262501716614,
+            "probs": [
+              0.9847262501716614,
+              0.0017070283647626638,
+              0.0006377877434715629,
+              0.012928935699164867
+            ]
+          },
+          "DESIGN": {
+            "label": "None",
+            "label_id": 0,
+            "confidence": 0.9473479390144348,
+            "probs": [
+              0.9473479390144348,
+              0.001061697374098003,
+              0.0008484733407385647,
+              0.05074186250567436
+            ]
+          },
+          "FEATURES": {
+            "label": "None",
+            "label_id": 0,
+            "confidence": 0.9860996007919312,
+            "probs": [
+              0.9860996007919312,
+              0.0015461058355867863,
+              0.0003707767464220524,
+              0.011983517557382584
+            ]
+          },
+          "GENERAL": {
+            "label": "None",
+            "label_id": 0,
+            "confidence": 0.8710405230522156,
+            "probs": [
+              0.8710405230522156,
+              0.0012133695418015122,
+              0.01568780094385147,
+              0.11205831170082092
+            ]
+          },
+          "PERFORMANCE": {
+            "label": "Positive",
+            "label_id": 3,
+            "confidence": 0.8785643577575684,
+            "probs": [
+              0.02584250457584858,
+              0.044820234179496765,
+              0.050772879272699356,
+              0.8785643577575684
+            ]
+          },
+          "PRICE": {
+            "label": "Positive",
+            "label_id": 3,
+            "confidence": 0.8556134104728699,
+            "probs": [
+              0.01602804660797119,
+              0.005961664021015167,
+              0.12239688634872437,
+              0.8556134104728699
+            ]
+          },
+          "SCREEN": {
+            "label": "None",
+            "label_id": 0,
+            "confidence": 0.9883319139480591,
+            "probs": [
+              0.9883319139480591,
+              0.003930729813873768,
+              6.186145037645474e-05,
+              0.00767546845600009
+            ]
+          },
+          "SER&ACC": {
+            "label": "Positive",
+            "label_id": 3,
+            "confidence": 0.9751039147377014,
+            "probs": [
+              0.0006970746326260269,
+              0.004173675086349249,
+              0.020025361329317093,
+              0.9751039147377014
+            ]
+          },
+          "STORAGE": {
+            "label": "None",
+            "label_id": 0,
+            "confidence": 0.9962728023529053,
+            "probs": [
+              0.9962728023529053,
+              0.0003709181910380721,
+              0.0004663018917199224,
+              0.002889984054490924
+            ]
+          }
+        },
+        "detected_aspects": [
+          "PERFORMANCE",
+          "PRICE",
+          "SER&ACC"
+        ],
+        "explanations": {
+          "PERFORMANCE": {
+            "label": "Positive",
+            "label_id": 3,
+            "confidence": 0.8785643577575684,
+            "threshold": 0.41,
+            "top_features": [
+              {
+                "feature": "aspect_cue_PERFORMANCE",
+                "raw_feature": "lexicon__aspect_cue_PERFORMANCE",
+                "group": "lexicon",
+                "weight": 0.77307,
+                "ad_weight": 0.72108,
+                "polarity_weight": 0.05199,
+                "value": 0.13572
+              },
+              {
+                "feature": "net_sentiment_ratio",
+                "raw_feature": "lexicon__net_sentiment_ratio",
+                "group": "lexicon",
+                "weight": 0.49356,
+                "ad_weight": -0.07241,
+                "polarity_weight": 0.56597,
+                "value": 0.29
+              },
+              {
+                "feature": "pos_cue_count",
+                "raw_feature": "lexicon__pos_cue_count",
+                "group": "lexicon",
+                "weight": 0.31144,
+                "ad_weight": 0.1366,
+                "polarity_weight": 0.17484,
+                "value": 0.16729
+              },
+              {
+                "feature": "num_aspect_cues_active",
+                "raw_feature": "lexicon__num_aspect_cues_active",
+                "group": "lexicon",
+                "weight": 0.28183,
+                "ad_weight": 0.2313,
+                "polarity_weight": 0.05053,
+                "value": 0.14
+              },
+              {
+                "feature": "chạy",
+                "raw_feature": "word__chạy",
+                "group": "word",
+                "weight": 0.18518,
+                "ad_weight": 0.13547,
+                "polarity_weight": 0.04971,
+                "value": 0.20478
+              },
+              {
+                "feature": "mượt_mà",
+                "raw_feature": "word__mượt_mà",
+                "group": "word",
+                "weight": 0.15211,
+                "ad_weight": 0.07892,
+                "polarity_weight": 0.07319,
+                "value": 0.22675
+              }
+            ],
+            "top_word_features": [
+              {
+                "feature": "chạy",
+                "raw_feature": "word__chạy",
+                "group": "word",
+                "weight": 0.18518,
+                "ad_weight": 0.13547,
+                "polarity_weight": 0.04971,
+                "value": 0.20478
+              },
+              {
+                "feature": "mượt_mà",
+                "raw_feature": "word__mượt_mà",
+                "group": "word",
+                "weight": 0.15211,
+                "ad_weight": 0.07892,
+                "polarity_weight": 0.07319,
+                "value": 0.22675
+              },
+              {
+                "feature": "máy chạy",
+                "raw_feature": "word__máy chạy",
+                "group": "word",
+                "weight": 0.09395,
+                "ad_weight": 0.07954,
+                "polarity_weight": 0.0144,
+                "value": 0.26455
+              },
+              {
+                "feature": "chạy mượt_mà",
+                "raw_feature": "word__chạy mượt_mà",
+                "group": "word",
+                "weight": 0.05103,
+                "ad_weight": 0.03033,
+                "polarity_weight": 0.0207,
+                "value": 0.38595
+              },
+              {
+                "feature": "tư_vấn nhiệt_tình",
+                "raw_feature": "word__tư_vấn nhiệt_tình",
+                "group": "word",
+                "weight": 0.0141,
+                "ad_weight": 0.02029,
+                "polarity_weight": -0.0062,
+                "value": 0.25386
+              },
+              {
+                "feature": "nhiệt_tình",
+                "raw_feature": "word__nhiệt_tình",
+                "group": "word",
+                "weight": 0.00913,
+                "ad_weight": 0.00473,
+                "polarity_weight": 0.0044,
+                "value": 0.17357
+              }
+            ],
+            "top_ad_features": [
+              {
+                "feature": "aspect_cue_PERFORMANCE",
+                "raw_feature": "lexicon__aspect_cue_PERFORMANCE",
+                "group": "lexicon",
+                "weight": 0.77307,
+                "ad_weight": 0.72108,
+                "polarity_weight": 0.05199,
+                "value": 0.13572
+              },
+              {
+                "feature": "num_aspect_cues_active",
+                "raw_feature": "lexicon__num_aspect_cues_active",
+                "group": "lexicon",
+                "weight": 0.28183,
+                "ad_weight": 0.2313,
+                "polarity_weight": 0.05053,
+                "value": 0.14
+              },
+              {
+                "feature": "pos_cue_count",
+                "raw_feature": "lexicon__pos_cue_count",
+                "group": "lexicon",
+                "weight": 0.31144,
+                "ad_weight": 0.1366,
+                "polarity_weight": 0.17484,
+                "value": 0.16729
+              },
+              {
+                "feature": "chạy",
+                "raw_feature": "word__chạy",
+                "group": "word",
+                "weight": 0.18518,
+                "ad_weight": 0.13547,
+                "polarity_weight": 0.04971,
+                "value": 0.20478
+              },
+              {
+                "feature": "mượ",
+                "raw_feature": "char__mượ",
+                "group": "char",
+                "weight": 0.12889,
+                "ad_weight": 0.08434,
+                "polarity_weight": 0.04455,
+                "value": 0.0651
+              },
+              {
+                "feature": "mượt",
+                "raw_feature": "char__mượt",
+                "group": "char",
+                "weight": 0.12698,
+                "ad_weight": 0.08012,
+                "polarity_weight": 0.04686,
+                "value": 0.0655
+              }
+            ],
+            "top_polarity_features": [
+              {
+                "feature": "net_sentiment_ratio",
+                "raw_feature": "lexicon__net_sentiment_ratio",
+                "group": "lexicon",
+                "weight": 0.49356,
+                "ad_weight": -0.07241,
+                "polarity_weight": 0.56597,
+                "value": 0.29
+              },
+              {
+                "feature": "pos_cue_count",
+                "raw_feature": "lexicon__pos_cue_count",
+                "group": "lexicon",
+                "weight": 0.31144,
+                "ad_weight": 0.1366,
+                "polarity_weight": 0.17484,
+                "value": 0.16729
+              },
+              {
+                "feature": "mượt_mà",
+                "raw_feature": "word__mượt_mà",
+                "group": "word",
+                "weight": 0.15211,
+                "ad_weight": 0.07892,
+                "polarity_weight": 0.07319,
+                "value": 0.22675
+              },
+              {
+                "feature": "aspect_cue_PERFORMANCE",
+                "raw_feature": "lexicon__aspect_cue_PERFORMANCE",
+                "group": "lexicon",
+                "weight": 0.77307,
+                "ad_weight": 0.72108,
+                "polarity_weight": 0.05199,
+                "value": 0.13572
+              },
+              {
+                "feature": "num_aspect_cues_active",
+                "raw_feature": "lexicon__num_aspect_cues_active",
+                "group": "lexicon",
+                "weight": 0.28183,
+                "ad_weight": 0.2313,
+                "polarity_weight": 0.05053,
+                "value": 0.14
+              },
+              {
+                "feature": " mư",
+                "raw_feature": "char__ mư",
+                "group": "char",
+                "weight": 0.12746,
+                "ad_weight": 0.07726,
+                "polarity_weight": 0.0502,
+                "value": 0.06522
+              }
+            ]
+          },
+          "PRICE": {
+            "label": "Positive",
+            "label_id": 3,
+            "confidence": 0.8556134104728699,
+            "threshold": 0.33,
+            "top_features": [
+              {
+                "feature": "aspect_cue_PRICE",
+                "raw_feature": "lexicon__aspect_cue_PRICE",
+                "group": "lexicon",
+                "weight": 1.05248,
+                "ad_weight": 0.89152,
+                "polarity_weight": 0.16096,
+                "value": 0.16699
+              },
+              {
+                "feature": "net_sentiment_ratio",
+                "raw_feature": "lexicon__net_sentiment_ratio",
+                "group": "lexicon",
+                "weight": 0.40214,
+                "ad_weight": 0.04496,
+                "polarity_weight": 0.35717,
+                "value": 0.29
+              },
+              {
+                "feature": "giá",
+                "raw_feature": "word__giá",
+                "group": "word",
+                "weight": 0.30336,
+                "ad_weight": 0.29902,
+                "polarity_weight": 0.00434,
+                "value": 0.13504
+              },
+              {
+                "feature": "giá hợp_lý",
+                "raw_feature": "word__giá hợp_lý",
+                "group": "word",
+                "weight": 0.21782,
+                "ad_weight": 0.04244,
+                "polarity_weight": 0.17538,
+                "value": 0.40081
+              },
+              {
+                "feature": "pos_cue_count",
+                "raw_feature": "lexicon__pos_cue_count",
+                "group": "lexicon",
+                "weight": 0.19899,
+                "ad_weight": 0.07099,
+                "polarity_weight": 0.12799,
+                "value": 0.16729
+              },
+              {
+                "feature": "num_aspect_cues_active",
+                "raw_feature": "lexicon__num_aspect_cues_active",
+                "group": "lexicon",
+                "weight": 0.15082,
+                "ad_weight": 0.13631,
+                "polarity_weight": 0.01451,
+                "value": 0.14
+              }
+            ],
+            "top_word_features": [
+              {
+                "feature": "giá",
+                "raw_feature": "word__giá",
+                "group": "word",
+                "weight": 0.30336,
+                "ad_weight": 0.29902,
+                "polarity_weight": 0.00434,
+                "value": 0.13504
+              },
+              {
+                "feature": "giá hợp_lý",
+                "raw_feature": "word__giá hợp_lý",
+                "group": "word",
+                "weight": 0.21782,
+                "ad_weight": 0.04244,
+                "polarity_weight": 0.17538,
+                "value": 0.40081
+              },
+              {
+                "feature": "hợp_lý",
+                "raw_feature": "word__hợp_lý",
+                "group": "word",
+                "weight": 0.10878,
+                "ad_weight": 0.02039,
+                "polarity_weight": 0.0884,
+                "value": 0.29952
+              },
+              {
+                "feature": "mượt_mà giá",
+                "raw_feature": "word__mượt_mà giá",
+                "group": "word",
+                "weight": 0.07749,
+                "ad_weight": 0.05618,
+                "polarity_weight": 0.02131,
+                "value": 0.43115
+              },
+              {
+                "feature": "chạy",
+                "raw_feature": "word__chạy",
+                "group": "word",
+                "weight": 0.03573,
+                "ad_weight": 0.05044,
+                "polarity_weight": -0.01471,
+                "value": 0.20478
+              },
+              {
+                "feature": "chạy mượt_mà",
+                "raw_feature": "word__chạy mượt_mà",
+                "group": "word",
+                "weight": 0.01867,
+                "ad_weight": 0.02278,
+                "polarity_weight": -0.00411,
+                "value": 0.38595
+              }
+            ],
+            "top_ad_features": [
+              {
+                "feature": "aspect_cue_PRICE",
+                "raw_feature": "lexicon__aspect_cue_PRICE",
+                "group": "lexicon",
+                "weight": 1.05248,
+                "ad_weight": 0.89152,
+                "polarity_weight": 0.16096,
+                "value": 0.16699
+              },
+              {
+                "feature": "giá",
+                "raw_feature": "word__giá",
+                "group": "word",
+                "weight": 0.30336,
+                "ad_weight": 0.29902,
+                "polarity_weight": 0.00434,
+                "value": 0.13504
+              },
+              {
+                "feature": "num_aspect_cues_active",
+                "raw_feature": "lexicon__num_aspect_cues_active",
+                "group": "lexicon",
+                "weight": 0.15082,
+                "ad_weight": 0.13631,
+                "polarity_weight": 0.01451,
+                "value": 0.14
+              },
+              {
+                "feature": " giá",
+                "raw_feature": "char__ giá",
+                "group": "char",
+                "weight": 0.11085,
+                "ad_weight": 0.10369,
+                "polarity_weight": 0.00717,
+                "value": 0.06539
+              },
+              {
+                "feature": " giá ",
+                "raw_feature": "char__ giá ",
+                "group": "char",
+                "weight": 0.09247,
+                "ad_weight": 0.08997,
+                "polarity_weight": 0.0025,
+                "value": 0.06682
+              },
+              {
+                "feature": "giá",
+                "raw_feature": "char__giá",
+                "group": "char",
+                "weight": 0.08554,
+                "ad_weight": 0.07707,
+                "polarity_weight": 0.00848,
+                "value": 0.0609
+              }
+            ],
+            "top_polarity_features": [
+              {
+                "feature": "net_sentiment_ratio",
+                "raw_feature": "lexicon__net_sentiment_ratio",
+                "group": "lexicon",
+                "weight": 0.40214,
+                "ad_weight": 0.04496,
+                "polarity_weight": 0.35717,
+                "value": 0.29
+              },
+              {
+                "feature": "giá hợp_lý",
+                "raw_feature": "word__giá hợp_lý",
+                "group": "word",
+                "weight": 0.21782,
+                "ad_weight": 0.04244,
+                "polarity_weight": 0.17538,
+                "value": 0.40081
+              },
+              {
+                "feature": "aspect_cue_PRICE",
+                "raw_feature": "lexicon__aspect_cue_PRICE",
+                "group": "lexicon",
+                "weight": 1.05248,
+                "ad_weight": 0.89152,
+                "polarity_weight": 0.16096,
+                "value": 0.16699
+              },
+              {
+                "feature": "pos_cue_count",
+                "raw_feature": "lexicon__pos_cue_count",
+                "group": "lexicon",
+                "weight": 0.19899,
+                "ad_weight": 0.07099,
+                "polarity_weight": 0.12799,
+                "value": 0.16729
+              },
+              {
+                "feature": "hợp_lý",
+                "raw_feature": "word__hợp_lý",
+                "group": "word",
+                "weight": 0.10878,
+                "ad_weight": 0.02039,
+                "polarity_weight": 0.0884,
+                "value": 0.29952
+              },
+              {
+                "feature": " hợp",
+                "raw_feature": "char__ hợp",
+                "group": "char",
+                "weight": 0.10644,
+                "ad_weight": 0.03427,
+                "polarity_weight": 0.07218,
+                "value": 0.12914
+              }
+            ]
+          },
+          "SER&ACC": {
+            "label": "Positive",
+            "label_id": 3,
+            "confidence": 0.9751039147377014,
+            "threshold": 0.23,
+            "top_features": [
+              {
+                "feature": "aspect_cue_SER&ACC",
+                "raw_feature": "lexicon__aspect_cue_SER&ACC",
+                "group": "lexicon",
+                "weight": 0.71274,
+                "ad_weight": 0.71424,
+                "polarity_weight": -0.0015,
+                "value": 0.19526
+              },
+              {
+                "feature": "net_sentiment_ratio",
+                "raw_feature": "lexicon__net_sentiment_ratio",
+                "group": "lexicon",
+                "weight": 0.56849,
+                "ad_weight": -0.01058,
+                "polarity_weight": 0.57907,
+                "value": 0.29
+              },
+              {
+                "feature": "pos_cue_count",
+                "raw_feature": "lexicon__pos_cue_count",
+                "group": "lexicon",
+                "weight": 0.25692,
+                "ad_weight": 0.08217,
+                "polarity_weight": 0.17475,
+                "value": 0.16729
+              },
+              {
+                "feature": "nhân_viên",
+                "raw_feature": "word__nhân_viên",
+                "group": "word",
+                "weight": 0.19373,
+                "ad_weight": 0.14494,
+                "polarity_weight": 0.04879,
+                "value": 0.1576
+              },
+              {
+                "feature": "nhiệt_tình",
+                "raw_feature": "word__nhiệt_tình",
+                "group": "word",
+                "weight": 0.19236,
+                "ad_weight": 0.11441,
+                "polarity_weight": 0.07795,
+                "value": 0.17357
+              },
+              {
+                "feature": "compound_word_ratio",
+                "raw_feature": "lexicon__compound_word_ratio",
+                "group": "lexicon",
+                "weight": 0.17215,
+                "ad_weight": 0.10285,
+                "polarity_weight": 0.0693,
+                "value": 0.21875
+              }
+            ],
+            "top_word_features": [
+              {
+                "feature": "nhân_viên",
+                "raw_feature": "word__nhân_viên",
+                "group": "word",
+                "weight": 0.19373,
+                "ad_weight": 0.14494,
+                "polarity_weight": 0.04879,
+                "value": 0.1576
+              },
+              {
+                "feature": "nhiệt_tình",
+                "raw_feature": "word__nhiệt_tình",
+                "group": "word",
+                "weight": 0.19236,
+                "ad_weight": 0.11441,
+                "polarity_weight": 0.07795,
+                "value": 0.17357
+              },
+              {
+                "feature": "máy chạy",
+                "raw_feature": "word__máy chạy",
+                "group": "word",
+                "weight": 0.06976,
+                "ad_weight": 0.09115,
+                "polarity_weight": -0.02139,
+                "value": 0.26455
+              },
+              {
+                "feature": "tư_vấn nhiệt_tình",
+                "raw_feature": "word__tư_vấn nhiệt_tình",
+                "group": "word",
+                "weight": 0.05859,
+                "ad_weight": 0.05101,
+                "polarity_weight": 0.00759,
+                "value": 0.25386
+              },
+              {
+                "feature": "nhân_viên tư_vấn",
+                "raw_feature": "word__nhân_viên tư_vấn",
+                "group": "word",
+                "weight": 0.04263,
+                "ad_weight": 0.03784,
+                "polarity_weight": 0.00479,
+                "value": 0.245
+              },
+              {
+                "feature": "tư_vấn",
+                "raw_feature": "word__tư_vấn",
+                "group": "word",
+                "weight": 0.02012,
+                "ad_weight": 0.02576,
+                "polarity_weight": -0.00564,
+                "value": 0.21345
+              }
+            ],
+            "top_ad_features": [
+              {
+                "feature": "aspect_cue_SER&ACC",
+                "raw_feature": "lexicon__aspect_cue_SER&ACC",
+                "group": "lexicon",
+                "weight": 0.71274,
+                "ad_weight": 0.71424,
+                "polarity_weight": -0.0015,
+                "value": 0.19526
+              },
+              {
+                "feature": "nhân_viên",
+                "raw_feature": "word__nhân_viên",
+                "group": "word",
+                "weight": 0.19373,
+                "ad_weight": 0.14494,
+                "polarity_weight": 0.04879,
+                "value": 0.1576
+              },
+              {
+                "feature": "num_aspect_cues_active",
+                "raw_feature": "lexicon__num_aspect_cues_active",
+                "group": "lexicon",
+                "weight": 0.14919,
+                "ad_weight": 0.12167,
+                "polarity_weight": 0.02752,
+                "value": 0.14
+              },
+              {
+                "feature": "nhiệt_tình",
+                "raw_feature": "word__nhiệt_tình",
+                "group": "word",
+                "weight": 0.19236,
+                "ad_weight": 0.11441,
+                "polarity_weight": 0.07795,
+                "value": 0.17357
+              },
+              {
+                "feature": "compound_word_ratio",
+                "raw_feature": "lexicon__compound_word_ratio",
+                "group": "lexicon",
+                "weight": 0.17215,
+                "ad_weight": 0.10285,
+                "polarity_weight": 0.0693,
+                "value": 0.21875
+              },
+              {
+                "feature": "máy chạy",
+                "raw_feature": "word__máy chạy",
+                "group": "word",
+                "weight": 0.06976,
+                "ad_weight": 0.09115,
+                "polarity_weight": -0.02139,
+                "value": 0.26455
+              }
+            ],
+            "top_polarity_features": [
+              {
+                "feature": "net_sentiment_ratio",
+                "raw_feature": "lexicon__net_sentiment_ratio",
+                "group": "lexicon",
+                "weight": 0.56849,
+                "ad_weight": -0.01058,
+                "polarity_weight": 0.57907,
+                "value": 0.29
+              },
+              {
+                "feature": "pos_cue_count",
+                "raw_feature": "lexicon__pos_cue_count",
+                "group": "lexicon",
+                "weight": 0.25692,
+                "ad_weight": 0.08217,
+                "polarity_weight": 0.17475,
+                "value": 0.16729
+              },
+              {
+                "feature": "nhiệt_tình",
+                "raw_feature": "word__nhiệt_tình",
+                "group": "word",
+                "weight": 0.19236,
+                "ad_weight": 0.11441,
+                "polarity_weight": 0.07795,
+                "value": 0.17357
+              },
+              {
+                "feature": "aspect_cue_PERFORMANCE",
+                "raw_feature": "lexicon__aspect_cue_PERFORMANCE",
+                "group": "lexicon",
+                "weight": 0.05063,
+                "ad_weight": -0.01936,
+                "polarity_weight": 0.06999,
+                "value": 0.13572
+              },
+              {
+                "feature": "compound_word_ratio",
+                "raw_feature": "lexicon__compound_word_ratio",
+                "group": "lexicon",
+                "weight": 0.17215,
+                "ad_weight": 0.10285,
+                "polarity_weight": 0.0693,
+                "value": 0.21875
+              },
+              {
+                "feature": "aspect_cue_PRICE",
+                "raw_feature": "lexicon__aspect_cue_PRICE",
+                "group": "lexicon",
+                "weight": 0.05797,
+                "ad_weight": 0.00019,
+                "polarity_weight": 0.05778,
+                "value": 0.16699
+              }
+            ]
+          }
+        }
+      },
+      {
+        "text": "chơi game hơi nóng máy và tụt pin nhanh , nhưng thiết_kế đẹp",
+        "model_type": "svm_2stage",
+        "text_field": "text_segmented",
+        "predictions": {
+          "BATTERY": {
+            "label": "Negative",
+            "label_id": 1,
+            "confidence": 0.8227668404579163,
+            "probs": [
+              0.0016100737266242504,
+              0.8227668404579163,
+              0.1620093733072281,
+              0.013613716699182987
+            ]
+          },
+          "CAMERA": {
+            "label": "None",
+            "label_id": 0,
+            "confidence": 0.9946889877319336,
+            "probs": [
+              0.9946889877319336,
+              0.0002574245445430279,
+              0.00025770626962184906,
+              0.004795900080353022
+            ]
+          },
+          "DESIGN": {
+            "label": "Positive",
+            "label_id": 3,
+            "confidence": 0.9339392185211182,
+            "probs": [
+              0.0001621241681277752,
+              0.010639533400535583,
+              0.05525914952158928,
+              0.9339392185211182
+            ]
+          },
+          "FEATURES": {
+            "label": "None",
+            "label_id": 0,
+            "confidence": 0.9880020022392273,
+            "probs": [
+              0.9880020022392273,
+              0.006783361546695232,
+              0.00034364432212896645,
+              0.004870993550866842
+            ]
+          },
+          "GENERAL": {
+            "label": "None",
+            "label_id": 0,
+            "confidence": 0.9563214182853699,
+            "probs": [
+              0.9563214182853699,
+              0.004593668505549431,
+              0.006007162854075432,
+              0.03307773172855377
+            ]
+          },
+          "PERFORMANCE": {
+            "label": "Negative",
+            "label_id": 1,
+            "confidence": 0.6861096620559692,
+            "probs": [
+              0.07281848788261414,
+              0.6861096620559692,
+              0.1890791654586792,
+              0.05199266970157623
+            ]
+          },
+          "PRICE": {
+            "label": "None",
+            "label_id": 0,
+            "confidence": 0.9787954092025757,
+            "probs": [
+              0.9787954092025757,
+              0.003654231084510684,
+              0.009534148499369621,
+              0.008016201667487621
+            ]
+          },
+          "SCREEN": {
+            "label": "None",
+            "label_id": 0,
+            "confidence": 0.9864636063575745,
+            "probs": [
+              0.9864636063575745,
+              0.0026638880372047424,
+              0.0009770361939445138,
+              0.00989549420773983
+            ]
+          },
+          "SER&ACC": {
+            "label": "None",
+            "label_id": 0,
+            "confidence": 0.9919266104698181,
+            "probs": [
+              0.9919266104698181,
+              0.0026632454246282578,
+              0.00023119553225114942,
+              0.0051789665594697
+            ]
+          },
+          "STORAGE": {
+            "label": "None",
+            "label_id": 0,
+            "confidence": 0.9991869926452637,
+            "probs": [
+              0.9991869926452637,
+              9.56984658841975e-05,
+              0.00012956482532899827,
+              0.0005877732182852924
+            ]
+          }
+        },
+        "detected_aspects": [
+          "BATTERY",
+          "DESIGN",
+          "PERFORMANCE"
+        ],
+        "explanations": {
+          "BATTERY": {
+            "label": "Negative",
+            "label_id": 1,
+            "confidence": 0.8227668404579163,
+            "threshold": 0.33,
+            "top_features": [
+              {
+                "feature": "aspect_cue_BATTERY",
+                "raw_feature": "lexicon__aspect_cue_BATTERY",
+                "group": "lexicon",
+                "weight": 1.09993,
+                "ad_weight": 1.16391,
+                "polarity_weight": -0.06398,
+                "value": 0.14991
+              },
+              {
+                "feature": "num_aspect_cues_active",
+                "raw_feature": "lexicon__num_aspect_cues_active",
+                "group": "lexicon",
+                "weight": 0.37988,
+                "ad_weight": 0.35087,
+                "polarity_weight": 0.02901,
+                "value": 0.14
+              },
+              {
+                "feature": "pin",
+                "raw_feature": "word__pin",
+                "group": "word",
+                "weight": 0.24697,
+                "ad_weight": 0.24116,
+                "polarity_weight": 0.00581,
+                "value": 0.07983
+              },
+              {
+                "feature": "tụt",
+                "raw_feature": "word__tụt",
+                "group": "word",
+                "weight": 0.16197,
+                "ad_weight": 0.07609,
+                "polarity_weight": 0.08588,
+                "value": 0.15861
+              },
+              {
+                "feature": " pi",
+                "raw_feature": "char__ pi",
+                "group": "char",
+                "weight": 0.1231,
+                "ad_weight": 0.121,
+                "polarity_weight": 0.0021,
+                "value": 0.06144
+              },
+              {
+                "feature": " pin ",
+                "raw_feature": "char__ pin ",
+                "group": "char",
+                "weight": 0.12108,
+                "ad_weight": 0.11058,
+                "polarity_weight": 0.0105,
+                "value": 0.06241
+              }
+            ],
+            "top_word_features": [
+              {
+                "feature": "pin",
+                "raw_feature": "word__pin",
+                "group": "word",
+                "weight": 0.24697,
+                "ad_weight": 0.24116,
+                "polarity_weight": 0.00581,
+                "value": 0.07983
+              },
+              {
+                "feature": "tụt",
+                "raw_feature": "word__tụt",
+                "group": "word",
+                "weight": 0.16197,
+                "ad_weight": 0.07609,
+                "polarity_weight": 0.08588,
+                "value": 0.15861
+              },
+              {
+                "feature": "nhanh",
+                "raw_feature": "word__nhanh",
+                "group": "word",
+                "weight": 0.1161,
+                "ad_weight": 0.04568,
+                "polarity_weight": 0.07041,
+                "value": 0.11758
+              },
+              {
+                "feature": "hơi",
+                "raw_feature": "word__hơi",
+                "group": "word",
+                "weight": 0.07325,
+                "ad_weight": -0.00052,
+                "polarity_weight": 0.07377,
+                "value": 0.13638
+              },
+              {
+                "feature": "tụt pin",
+                "raw_feature": "word__tụt pin",
+                "group": "word",
+                "weight": 0.05611,
+                "ad_weight": -0.03887,
+                "polarity_weight": 0.09499,
+                "value": 0.23631
+              },
+              {
+                "feature": "và",
+                "raw_feature": "word__và",
+                "group": "word",
+                "weight": 0.01845,
+                "ad_weight": -0.00156,
+                "polarity_weight": 0.02001,
+                "value": 0.11871
+              }
+            ],
+            "top_ad_features": [
+              {
+                "feature": "aspect_cue_BATTERY",
+                "raw_feature": "lexicon__aspect_cue_BATTERY",
+                "group": "lexicon",
+                "weight": 1.09993,
+                "ad_weight": 1.16391,
+                "polarity_weight": -0.06398,
+                "value": 0.14991
+              },
+              {
+                "feature": "num_aspect_cues_active",
+                "raw_feature": "lexicon__num_aspect_cues_active",
+                "group": "lexicon",
+                "weight": 0.37988,
+                "ad_weight": 0.35087,
+                "polarity_weight": 0.02901,
+                "value": 0.14
+              },
+              {
+                "feature": "pin",
+                "raw_feature": "word__pin",
+                "group": "word",
+                "weight": 0.24697,
+                "ad_weight": 0.24116,
+                "polarity_weight": 0.00581,
+                "value": 0.07983
+              },
+              {
+                "feature": " pi",
+                "raw_feature": "char__ pi",
+                "group": "char",
+                "weight": 0.1231,
+                "ad_weight": 0.121,
+                "polarity_weight": 0.0021,
+                "value": 0.06144
+              },
+              {
+                "feature": " pin",
+                "raw_feature": "char__ pin",
+                "group": "char",
+                "weight": 0.12075,
+                "ad_weight": 0.11761,
+                "polarity_weight": 0.00314,
+                "value": 0.06156
+              },
+              {
+                "feature": "pin",
+                "raw_feature": "char__pin",
+                "group": "char",
+                "weight": 0.11887,
+                "ad_weight": 0.117,
+                "polarity_weight": 0.00187,
+                "value": 0.06148
+              }
+            ],
+            "top_polarity_features": [
+              {
+                "feature": "tụt pin",
+                "raw_feature": "word__tụt pin",
+                "group": "word",
+                "weight": 0.05611,
+                "ad_weight": -0.03887,
+                "polarity_weight": 0.09499,
+                "value": 0.23631
+              },
+              {
+                "feature": "tụt",
+                "raw_feature": "word__tụt",
+                "group": "word",
+                "weight": 0.16197,
+                "ad_weight": 0.07609,
+                "polarity_weight": 0.08588,
+                "value": 0.15861
+              },
+              {
+                "feature": "hơi",
+                "raw_feature": "word__hơi",
+                "group": "word",
+                "weight": 0.07325,
+                "ad_weight": -0.00052,
+                "polarity_weight": 0.07377,
+                "value": 0.13638
+              },
+              {
+                "feature": "nhanh",
+                "raw_feature": "word__nhanh",
+                "group": "word",
+                "weight": 0.1161,
+                "ad_weight": 0.04568,
+                "polarity_weight": 0.07041,
+                "value": 0.11758
+              },
+              {
+                "feature": "ụt ",
+                "raw_feature": "char__ụt ",
+                "group": "char",
+                "weight": 0.10879,
+                "ad_weight": 0.04579,
+                "polarity_weight": 0.063,
+                "value": 0.12101
+              },
+              {
+                "feature": " tụ",
+                "raw_feature": "char__ tụ",
+                "group": "char",
+                "weight": 0.07876,
+                "ad_weight": 0.03811,
+                "polarity_weight": 0.04065,
+                "value": 0.12347
+              }
+            ]
+          },
+          "DESIGN": {
+            "label": "Positive",
+            "label_id": 3,
+            "confidence": 0.9339392185211182,
+            "threshold": 0.33,
+            "top_features": [
+              {
+                "feature": "đẹp",
+                "raw_feature": "word__đẹp",
+                "group": "word",
+                "weight": 0.39228,
+                "ad_weight": 0.24602,
+                "polarity_weight": 0.14625,
+                "value": 0.117
+              },
+              {
+                "feature": "aspect_cue_DESIGN",
+                "raw_feature": "lexicon__aspect_cue_DESIGN",
+                "group": "lexicon",
+                "weight": 0.31178,
+                "ad_weight": 0.34213,
+                "polarity_weight": -0.03036,
+                "value": 0.09193
+              },
+              {
+                "feature": "thiết_kế",
+                "raw_feature": "word__thiết_kế",
+                "group": "word",
+                "weight": 0.23968,
+                "ad_weight": 0.19173,
+                "polarity_weight": 0.04794,
+                "value": 0.18206
+              },
+              {
+                "feature": "đẹp",
+                "raw_feature": "char__đẹp",
+                "group": "char",
+                "weight": 0.20978,
+                "ad_weight": 0.13188,
+                "polarity_weight": 0.07789,
+                "value": 0.0894
+              },
+              {
+                "feature": "ẹp ",
+                "raw_feature": "char__ẹp ",
+                "group": "char",
+                "weight": 0.20574,
+                "ad_weight": 0.13546,
+                "polarity_weight": 0.07028,
+                "value": 0.08938
+              },
+              {
+                "feature": "đẹp ",
+                "raw_feature": "char__đẹp ",
+                "group": "char",
+                "weight": 0.20455,
+                "ad_weight": 0.12946,
+                "polarity_weight": 0.07509,
+                "value": 0.08975
+              }
+            ],
+            "top_word_features": [
+              {
+                "feature": "đẹp",
+                "raw_feature": "word__đẹp",
+                "group": "word",
+                "weight": 0.39228,
+                "ad_weight": 0.24602,
+                "polarity_weight": 0.14625,
+                "value": 0.117
+              },
+              {
+                "feature": "thiết_kế",
+                "raw_feature": "word__thiết_kế",
+                "group": "word",
+                "weight": 0.23968,
+                "ad_weight": 0.19173,
+                "polarity_weight": 0.04794,
+                "value": 0.18206
+              },
+              {
+                "feature": "thiết_kế đẹp",
+                "raw_feature": "word__thiết_kế đẹp",
+                "group": "word",
+                "weight": 0.1408,
+                "ad_weight": 0.08051,
+                "polarity_weight": 0.06028,
+                "value": 0.22213
+              },
+              {
+                "feature": "hơi nóng",
+                "raw_feature": "word__hơi nóng",
+                "group": "word",
+                "weight": 0.09028,
+                "ad_weight": 0.05919,
+                "polarity_weight": 0.03109,
+                "value": 0.25456
+              },
+              {
+                "feature": "pin nhanh",
+                "raw_feature": "word__pin nhanh",
+                "group": "word",
+                "weight": 0.05939,
+                "ad_weight": 0.04511,
+                "polarity_weight": 0.01427,
+                "value": 0.22734
+              },
+              {
+                "feature": "máy",
+                "raw_feature": "word__máy",
+                "group": "word",
+                "weight": 0.02969,
+                "ad_weight": 0.02814,
+                "polarity_weight": 0.00155,
+                "value": 0.07706
+              }
+            ],
+            "top_ad_features": [
+              {
+                "feature": "aspect_cue_DESIGN",
+                "raw_feature": "lexicon__aspect_cue_DESIGN",
+                "group": "lexicon",
+                "weight": 0.31178,
+                "ad_weight": 0.34213,
+                "polarity_weight": -0.03036,
+                "value": 0.09193
+              },
+              {
+                "feature": "đẹp",
+                "raw_feature": "word__đẹp",
+                "group": "word",
+                "weight": 0.39228,
+                "ad_weight": 0.24602,
+                "polarity_weight": 0.14625,
+                "value": 0.117
+              },
+              {
+                "feature": "thiết_kế",
+                "raw_feature": "word__thiết_kế",
+                "group": "word",
+                "weight": 0.23968,
+                "ad_weight": 0.19173,
+                "polarity_weight": 0.04794,
+                "value": 0.18206
+              },
+              {
+                "feature": "num_aspect_cues_active",
+                "raw_feature": "lexicon__num_aspect_cues_active",
+                "group": "lexicon",
+                "weight": 0.13525,
+                "ad_weight": 0.15734,
+                "polarity_weight": -0.02209,
+                "value": 0.14
+              },
+              {
+                "feature": "ẹp ",
+                "raw_feature": "char__ẹp ",
+                "group": "char",
+                "weight": 0.20574,
+                "ad_weight": 0.13546,
+                "polarity_weight": 0.07028,
+                "value": 0.08938
+              },
+              {
+                "feature": "đẹp",
+                "raw_feature": "char__đẹp",
+                "group": "char",
+                "weight": 0.20978,
+                "ad_weight": 0.13188,
+                "polarity_weight": 0.07789,
+                "value": 0.0894
+              }
+            ],
+            "top_polarity_features": [
+              {
+                "feature": "đẹp",
+                "raw_feature": "word__đẹp",
+                "group": "word",
+                "weight": 0.39228,
+                "ad_weight": 0.24602,
+                "polarity_weight": 0.14625,
+                "value": 0.117
+              },
+              {
+                "feature": "pos_cue_count",
+                "raw_feature": "lexicon__pos_cue_count",
+                "group": "lexicon",
+                "weight": 0.19643,
+                "ad_weight": 0.0773,
+                "polarity_weight": 0.11914,
+                "value": 0.11419
+              },
+              {
+                "feature": "đẹp",
+                "raw_feature": "char__đẹp",
+                "group": "char",
+                "weight": 0.20978,
+                "ad_weight": 0.13188,
+                "polarity_weight": 0.07789,
+                "value": 0.0894
+              },
+              {
+                "feature": "đẹp ",
+                "raw_feature": "char__đẹp ",
+                "group": "char",
+                "weight": 0.20455,
+                "ad_weight": 0.12946,
+                "polarity_weight": 0.07509,
+                "value": 0.08975
+              },
+              {
+                "feature": " đẹ",
+                "raw_feature": "char__ đẹ",
+                "group": "char",
+                "weight": 0.18055,
+                "ad_weight": 0.10737,
+                "polarity_weight": 0.07318,
+                "value": 0.09113
+              },
+              {
+                "feature": " đẹp",
+                "raw_feature": "char__ đẹp",
+                "group": "char",
+                "weight": 0.18055,
+                "ad_weight": 0.10737,
+                "polarity_weight": 0.07318,
+                "value": 0.09113
+              }
+            ]
+          },
+          "PERFORMANCE": {
+            "label": "Negative",
+            "label_id": 1,
+            "confidence": 0.6861096620559692,
+            "threshold": 0.41,
+            "top_features": [
+              {
+                "feature": "aspect_cue_PERFORMANCE",
+                "raw_feature": "lexicon__aspect_cue_PERFORMANCE",
+                "group": "lexicon",
+                "weight": 0.94986,
+                "ad_weight": 1.17603,
+                "polarity_weight": -0.22617,
+                "value": 0.22134
+              },
+              {
+                "feature": "num_aspect_cues_active",
+                "raw_feature": "lexicon__num_aspect_cues_active",
+                "group": "lexicon",
+                "weight": 0.22893,
+                "ad_weight": 0.2313,
+                "polarity_weight": -0.00237,
+                "value": 0.14
+              },
+              {
+                "feature": "hơi nóng",
+                "raw_feature": "word__hơi nóng",
+                "group": "word",
+                "weight": 0.18177,
+                "ad_weight": 0.09444,
+                "polarity_weight": 0.08733,
+                "value": 0.25456
+              },
+              {
+                "feature": "nóng",
+                "raw_feature": "word__nóng",
+                "group": "word",
+                "weight": 0.1102,
+                "ad_weight": 0.08921,
+                "polarity_weight": 0.02099,
+                "value": 0.15534
+              },
+              {
+                "feature": "nhanh nhưng",
+                "raw_feature": "word__nhanh nhưng",
+                "group": "word",
+                "weight": 0.07152,
+                "ad_weight": 0.02148,
+                "polarity_weight": 0.05004,
+                "value": 0.25321
+              },
+              {
+                "feature": "game hơi",
+                "raw_feature": "word__game hơi",
+                "group": "word",
+                "weight": 0.0695,
+                "ad_weight": 0.01051,
+                "polarity_weight": 0.05898,
+                "value": 0.30141
+              }
+            ],
+            "top_word_features": [
+              {
+                "feature": "hơi nóng",
+                "raw_feature": "word__hơi nóng",
+                "group": "word",
+                "weight": 0.18177,
+                "ad_weight": 0.09444,
+                "polarity_weight": 0.08733,
+                "value": 0.25456
+              },
+              {
+                "feature": "nóng",
+                "raw_feature": "word__nóng",
+                "group": "word",
+                "weight": 0.1102,
+                "ad_weight": 0.08921,
+                "polarity_weight": 0.02099,
+                "value": 0.15534
+              },
+              {
+                "feature": "nhanh nhưng",
+                "raw_feature": "word__nhanh nhưng",
+                "group": "word",
+                "weight": 0.07152,
+                "ad_weight": 0.02148,
+                "polarity_weight": 0.05004,
+                "value": 0.25321
+              },
+              {
+                "feature": "game hơi",
+                "raw_feature": "word__game hơi",
+                "group": "word",
+                "weight": 0.0695,
+                "ad_weight": 0.01051,
+                "polarity_weight": 0.05898,
+                "value": 0.30141
+              },
+              {
+                "feature": "nhưng thiết_kế",
+                "raw_feature": "word__nhưng thiết_kế",
+                "group": "word",
+                "weight": 0.06723,
+                "ad_weight": 0.07218,
+                "polarity_weight": -0.00495,
+                "value": 0.35843
+              },
+              {
+                "feature": "và tụt",
+                "raw_feature": "word__và tụt",
+                "group": "word",
+                "weight": 0.06453,
+                "ad_weight": 0.02584,
+                "polarity_weight": 0.03868,
+                "value": 0.38884
+              }
+            ],
+            "top_ad_features": [
+              {
+                "feature": "aspect_cue_PERFORMANCE",
+                "raw_feature": "lexicon__aspect_cue_PERFORMANCE",
+                "group": "lexicon",
+                "weight": 0.94986,
+                "ad_weight": 1.17603,
+                "polarity_weight": -0.22617,
+                "value": 0.22134
+              },
+              {
+                "feature": "num_aspect_cues_active",
+                "raw_feature": "lexicon__num_aspect_cues_active",
+                "group": "lexicon",
+                "weight": 0.22893,
+                "ad_weight": 0.2313,
+                "polarity_weight": -0.00237,
+                "value": 0.14
+              },
+              {
+                "feature": "hơi nóng",
+                "raw_feature": "word__hơi nóng",
+                "group": "word",
+                "weight": 0.18177,
+                "ad_weight": 0.09444,
+                "polarity_weight": 0.08733,
+                "value": 0.25456
+              },
+              {
+                "feature": "pos_cue_count",
+                "raw_feature": "lexicon__pos_cue_count",
+                "group": "lexicon",
+                "weight": -0.03963,
+                "ad_weight": 0.09324,
+                "polarity_weight": -0.13287,
+                "value": 0.11419
+              },
+              {
+                "feature": "nóng",
+                "raw_feature": "word__nóng",
+                "group": "word",
+                "weight": 0.1102,
+                "ad_weight": 0.08921,
+                "polarity_weight": 0.02099,
+                "value": 0.15534
+              },
+              {
+                "feature": "nhưng thiết_kế",
+                "raw_feature": "word__nhưng thiết_kế",
+                "group": "word",
+                "weight": 0.06723,
+                "ad_weight": 0.07218,
+                "polarity_weight": -0.00495,
+                "value": 0.35843
+              }
+            ],
+            "top_polarity_features": [
+              {
+                "feature": "hơi nóng",
+                "raw_feature": "word__hơi nóng",
+                "group": "word",
+                "weight": 0.18177,
+                "ad_weight": 0.09444,
+                "polarity_weight": 0.08733,
+                "value": 0.25456
+              },
+              {
+                "feature": "game hơi",
+                "raw_feature": "word__game hơi",
+                "group": "word",
+                "weight": 0.0695,
+                "ad_weight": 0.01051,
+                "polarity_weight": 0.05898,
+                "value": 0.30141
+              },
+              {
+                "feature": "nhanh nhưng",
+                "raw_feature": "word__nhanh nhưng",
+                "group": "word",
+                "weight": 0.07152,
+                "ad_weight": 0.02148,
+                "polarity_weight": 0.05004,
+                "value": 0.25321
+              },
+              {
+                "feature": "hơi",
+                "raw_feature": "word__hơi",
+                "group": "word",
+                "weight": 0.03604,
+                "ad_weight": -0.00362,
+                "polarity_weight": 0.03967,
+                "value": 0.13638
+              },
+              {
+                "feature": "và tụt",
+                "raw_feature": "word__và tụt",
+                "group": "word",
+                "weight": 0.06453,
+                "ad_weight": 0.02584,
+                "polarity_weight": 0.03868,
+                "value": 0.38884
+              },
+              {
+                "feature": "pin nhanh",
+                "raw_feature": "word__pin nhanh",
+                "group": "word",
+                "weight": -0.00541,
+                "ad_weight": -0.04054,
+                "polarity_weight": 0.03513,
+                "value": 0.22734
+              }
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "model_type": "svm_2stage",
+  "aspects": [
+    "BATTERY",
+    "CAMERA",
+    "DESIGN",
+    "FEATURES",
+    "GENERAL",
+    "PERFORMANCE",
+    "PRICE",
+    "SCREEN",
+    "SER&ACC",
+    "STORAGE"
+  ],
+  "text_field": "text_segmented",
+  "n_features": 48542,
+  "hyperparams": {
+    "C_ad": 0.5,
+    "C_pol": 1.0,
+    "ad_class_weight": null,
+    "pol_class_weight": "balanced",
+    "direct_class_weight": null,
+    "calibration_cv": 3,
+    "random_state": 42
+  },
+  "feature_config": {
+    "use_word_ngram": true,
+    "use_char_ngram": true,
+    "use_lexicon": true,
+    "max_word_features": 45000,
+    "max_char_features": 75000,
+    "word_min_df": 2,
+    "char_min_df": 3,
+    "lexicon_weight": 0.35
+  },
+  "thresholds": {
+    "BATTERY": 0.33,
+    "CAMERA": 0.54,
+    "DESIGN": 0.33,
+    "FEATURES": 0.24,
+    "GENERAL": 0.44,
+    "PERFORMANCE": 0.41,
+    "PRICE": 0.33,
+    "SCREEN": 0.32,
+    "SER&ACC": 0.23,
+    "STORAGE": 0.14
+  }
+}

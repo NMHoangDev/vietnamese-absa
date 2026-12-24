@@ -1,0 +1,76 @@
+{
+  "run_name": "phobert_vanilla",
+  "best_epoch": 3,
+  "total_train_time_sec": 2553.99,
+  "hardware": {
+    "device": "cuda",
+    "cuda_available": true,
+    "gpu_name": "NVIDIA GeForce MX570",
+    "vram_gb": 2.0,
+    "bf16_supported": true,
+    "torch_version": "2.14.1+cu126",
+    "cpu_count": 12
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.93141,
+      "train_loss_joint": 0.93141,
+      "train_loss_ad": 0.0,
+      "train_loss_pol": 0.0,
+      "lr_backbone": 3.730261016362052e-05,
+      "dev_ad_micro_f1": 0.85285,
+      "dev_ad_macro_f1": 0.74618,
+      "dev_polarity_macro_f1": 0.69219,
+      "dev_joint_micro_f1": 0.72444,
+      "dev_joint_macro_f1": 0.62264,
+      "dev_exact_match": 0.28327,
+      "epoch_time_sec": 682.88
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.53344,
+      "train_loss_joint": 0.53344,
+      "train_loss_ad": 0.0,
+      "train_loss_pol": 0.0,
+      "lr_backbone": 2.3449496059746508e-05,
+      "dev_ad_micro_f1": 0.89575,
+      "dev_ad_macro_f1": 0.79773,
+      "dev_polarity_macro_f1": 0.74627,
+      "dev_joint_micro_f1": 0.78626,
+      "dev_joint_macro_f1": 0.68956,
+      "dev_exact_match": 0.38399,
+      "epoch_time_sec": 620.45
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.4347,
+      "train_loss_joint": 0.4347,
+      "train_loss_ad": 0.0,
+      "train_loss_pol": 0.0,
+      "lr_backbone": 7.135123809280755e-06,
+      "dev_ad_micro_f1": 0.90837,
+      "dev_ad_macro_f1": 0.80977,
+      "dev_polarity_macro_f1": 0.75771,
+      "dev_joint_micro_f1": 0.80432,
+      "dev_joint_macro_f1": 0.70784,
+      "dev_exact_match": 0.43975,
+      "epoch_time_sec": 621.84
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.39388,
+      "train_loss_joint": 0.39388,
+      "train_loss_ad": 0.0,
+      "train_loss_pol": 0.0,
+      "lr_backbone": 0.0,
+      "dev_ad_micro_f1": 0.90799,
+      "dev_ad_macro_f1": 0.81007,
+      "dev_polarity_macro_f1": 0.76048,
+      "dev_joint_micro_f1": 0.80419,
+      "dev_joint_macro_f1": 0.70909,
+      "dev_exact_match": 0.43615,
+      "epoch_time_sec": 623.96
+    }
+  ]
+}

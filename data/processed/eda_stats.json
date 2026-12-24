@@ -1,0 +1,722 @@
+{
+  "dataset": "UIT-ViSFD",
+  "source": "LuongPhan/UIT-ViSFD (official GitHub release)",
+  "total_samples": 11122,
+  "aspects": [
+    "BATTERY",
+    "CAMERA",
+    "DESIGN",
+    "FEATURES",
+    "GENERAL",
+    "PERFORMANCE",
+    "PRICE",
+    "SCREEN",
+    "SER&ACC",
+    "STORAGE"
+  ],
+  "label_to_id": {
+    "None": 0,
+    "Negative": 1,
+    "Neutral": 2,
+    "Positive": 3
+  },
+  "splits": {
+    "train": {
+      "count": 7786,
+      "pct": 70.01,
+      "n_star_distribution": {
+        "1": 1271,
+        "2": 567,
+        "3": 1012,
+        "4": 1266,
+        "5": 3670
+      }
+    },
+    "dev": {
+      "count": 1112,
+      "pct": 10.0,
+      "n_star_distribution": {
+        "1": 172,
+        "2": 81,
+        "3": 156,
+        "4": 188,
+        "5": 515
+      }
+    },
+    "test": {
+      "count": 2224,
+      "pct": 20.0,
+      "n_star_distribution": {
+        "1": 388,
+        "2": 181,
+        "3": 258,
+        "4": 397,
+        "5": 1000
+      }
+    }
+  },
+  "leakage_check": {
+    "exact_raw_overlap": {
+      "train_dev": 0,
+      "train_test": 0,
+      "dev_test": 0
+    },
+    "normalized_lower_overlap": {
+      "train_dev": 3,
+      "train_test": 5,
+      "dev_test": 0
+    }
+  },
+  "overall_active_polarity": {
+    "Negative": 10685,
+    "Neutral": 4101,
+    "Positive": 19124,
+    "total_mentions": 33910
+  },
+  "aspect_distribution": {
+    "BATTERY": {
+      "total": {
+        "None": 6000,
+        "Negative": 1746,
+        "Neutral": 492,
+        "Positive": 2884
+      },
+      "active_count": 5122,
+      "active_pct": 46.05,
+      "polarity_imbalance_ratio": 5.86,
+      "none_to_active_ratio": 1.17,
+      "per_split": {
+        "train": {
+          "None": 4182,
+          "Negative": 1228,
+          "Neutral": 349,
+          "Positive": 2027
+        },
+        "dev": {
+          "None": 608,
+          "Negative": 150,
+          "Neutral": 51,
+          "Positive": 303
+        },
+        "test": {
+          "None": 1210,
+          "Negative": 368,
+          "Neutral": 92,
+          "Positive": 554
+        }
+      }
+    },
+    "CAMERA": {
+      "total": {
+        "None": 8092,
+        "Negative": 886,
+        "Neutral": 395,
+        "Positive": 1749
+      },
+      "active_count": 3030,
+      "active_pct": 27.24,
+      "polarity_imbalance_ratio": 4.43,
+      "none_to_active_ratio": 2.67,
+      "per_split": {
+        "train": {
+          "None": 5640,
+          "Negative": 627,
+          "Neutral": 288,
+          "Positive": 1231
+        },
+        "dev": {
+          "None": 816,
+          "Negative": 88,
+          "Neutral": 36,
+          "Positive": 172
+        },
+        "test": {
+          "None": 1636,
+          "Negative": 171,
+          "Neutral": 71,
+          "Positive": 346
+        }
+      }
+    },
+    "DESIGN": {
+      "total": {
+        "None": 9159,
+        "Negative": 438,
+        "Neutral": 117,
+        "Positive": 1408
+      },
+      "active_count": 1963,
+      "active_pct": 17.65,
+      "polarity_imbalance_ratio": 12.03,
+      "none_to_active_ratio": 4.67,
+      "per_split": {
+        "train": {
+          "None": 6408,
+          "Negative": 302,
+          "Neutral": 77,
+          "Positive": 999
+        },
+        "dev": {
+          "None": 925,
+          "Negative": 40,
+          "Neutral": 12,
+          "Positive": 135
+        },
+        "test": {
+          "None": 1826,
+          "Negative": 96,
+          "Neutral": 28,
+          "Positive": 274
+        }
+      }
+    },
+    "FEATURES": {
+      "total": {
+        "None": 7388,
+        "Negative": 2351,
+        "Neutral": 283,
+        "Positive": 1100
+      },
+      "active_count": 3734,
+      "active_pct": 33.57,
+      "polarity_imbalance_ratio": 8.31,
+      "none_to_active_ratio": 1.98,
+      "per_split": {
+        "train": {
+          "None": 5144,
+          "Negative": 1659,
+          "Neutral": 198,
+          "Positive": 785
+        },
+        "dev": {
+          "None": 731,
+          "Negative": 233,
+          "Neutral": 33,
+          "Positive": 115
+        },
+        "test": {
+          "None": 1513,
+          "Negative": 459,
+          "Neutral": 52,
+          "Positive": 200
+        }
+      }
+    },
+    "GENERAL": {
+      "total": {
+        "None": 4186,
+        "Negative": 1370,
+        "Neutral": 407,
+        "Positive": 5159
+      },
+      "active_count": 6936,
+      "active_pct": 62.36,
+      "polarity_imbalance_ratio": 12.68,
+      "none_to_active_ratio": 0.6,
+      "per_split": {
+        "train": {
+          "None": 2920,
+          "Negative": 949,
+          "Neutral": 290,
+          "Positive": 3627
+        },
+        "dev": {
+          "None": 423,
+          "Negative": 127,
+          "Neutral": 34,
+          "Positive": 528
+        },
+        "test": {
+          "None": 843,
+          "Negative": 294,
+          "Neutral": 83,
+          "Positive": 1004
+        }
+      }
+    },
+    "PERFORMANCE": {
+      "total": {
+        "None": 5228,
+        "Negative": 2160,
+        "Neutral": 552,
+        "Positive": 3182
+      },
+      "active_count": 5894,
+      "active_pct": 52.99,
+      "polarity_imbalance_ratio": 5.76,
+      "none_to_active_ratio": 0.89,
+      "per_split": {
+        "train": {
+          "None": 3646,
+          "Negative": 1496,
+          "Neutral": 391,
+          "Positive": 2253
+        },
+        "dev": {
+          "None": 530,
+          "Negative": 210,
+          "Neutral": 45,
+          "Positive": 327
+        },
+        "test": {
+          "None": 1052,
+          "Negative": 454,
+          "Neutral": 116,
+          "Positive": 602
+        }
+      }
+    },
+    "PRICE": {
+      "total": {
+        "None": 8240,
+        "Negative": 431,
+        "Neutral": 1608,
+        "Positive": 843
+      },
+      "active_count": 2882,
+      "active_pct": 25.91,
+      "polarity_imbalance_ratio": 3.73,
+      "none_to_active_ratio": 2.86,
+      "per_split": {
+        "train": {
+          "None": 5725,
+          "Negative": 316,
+          "Neutral": 1136,
+          "Positive": 609
+        },
+        "dev": {
+          "None": 860,
+          "Negative": 36,
+          "Neutral": 144,
+          "Positive": 72
+        },
+        "test": {
+          "None": 1655,
+          "Negative": 79,
+          "Neutral": 328,
+          "Positive": 162
+        }
+      }
+    },
+    "SCREEN": {
+      "total": {
+        "None": 9783,
+        "Negative": 542,
+        "Neutral": 85,
+        "Positive": 712
+      },
+      "active_count": 1339,
+      "active_pct": 12.04,
+      "polarity_imbalance_ratio": 8.38,
+      "none_to_active_ratio": 7.31,
+      "per_split": {
+        "train": {
+          "None": 6837,
+          "Negative": 379,
+          "Neutral": 56,
+          "Positive": 514
+        },
+        "dev": {
+          "None": 991,
+          "Negative": 47,
+          "Neutral": 12,
+          "Positive": 62
+        },
+        "test": {
+          "None": 1955,
+          "Negative": 116,
+          "Neutral": 17,
+          "Positive": 136
+        }
+      }
+    },
+    "SER&ACC": {
+      "total": {
+        "None": 8244,
+        "Negative": 732,
+        "Neutral": 147,
+        "Positive": 1999
+      },
+      "active_count": 2878,
+      "active_pct": 25.88,
+      "polarity_imbalance_ratio": 13.6,
+      "none_to_active_ratio": 2.86,
+      "per_split": {
+        "train": {
+          "None": 5791,
+          "Negative": 487,
+          "Neutral": 107,
+          "Positive": 1401
+        },
+        "dev": {
+          "None": 822,
+          "Negative": 78,
+          "Neutral": 13,
+          "Positive": 199
+        },
+        "test": {
+          "None": 1631,
+          "Negative": 167,
+          "Neutral": 27,
+          "Positive": 399
+        }
+      }
+    },
+    "STORAGE": {
+      "total": {
+        "None": 10990,
+        "Negative": 29,
+        "Neutral": 15,
+        "Positive": 88
+      },
+      "active_count": 132,
+      "active_pct": 1.19,
+      "polarity_imbalance_ratio": 5.87,
+      "none_to_active_ratio": 83.26,
+      "per_split": {
+        "train": {
+          "None": 7695,
+          "Negative": 21,
+          "Neutral": 11,
+          "Positive": 59
+        },
+        "dev": {
+          "None": 1098,
+          "Negative": 2,
+          "Neutral": 1,
+          "Positive": 11
+        },
+        "test": {
+          "None": 2197,
+          "Negative": 6,
+          "Neutral": 3,
+          "Positive": 18
+        }
+      }
+    }
+  },
+  "aspects_per_review": {
+    "mean": 3.049,
+    "std": 1.464,
+    "median": 3.0,
+    "min": 0,
+    "max": 9,
+    "zero_canonical_aspect_reviews": 170,
+    "multi_aspect_reviews_ge2": 9477,
+    "multi_aspect_pct": 85.21,
+    "mixed_pos_and_neg_reviews": 2727,
+    "mixed_pos_and_neg_pct": 24.52,
+    "histogram": {
+      "0": 170,
+      "1": 1475,
+      "2": 2599,
+      "3": 2876,
+      "4": 2212,
+      "5": 1157,
+      "6": 485,
+      "7": 120,
+      "8": 26,
+      "9": 2
+    }
+  },
+  "length_stats": {
+    "raw_char_length": {
+      "mean": 158.73,
+      "std": 88.09,
+      "min": 10,
+      "p25": 98.0,
+      "p50": 129.0,
+      "p75": 188.0,
+      "p90": 279.0,
+      "p95": 342.0,
+      "p99": 474.8,
+      "max": 850,
+      "pct_le_64": 0.76,
+      "pct_le_128": 49.97,
+      "pct_le_256": 87.45
+    },
+    "text_norm_word_count": {
+      "mean": 36.71,
+      "std": 20.5,
+      "min": 2,
+      "p25": 23.0,
+      "p50": 30.0,
+      "p75": 44.0,
+      "p90": 65.0,
+      "p95": 79.0,
+      "p99": 110.0,
+      "max": 208,
+      "pct_le_64": 89.88,
+      "pct_le_128": 99.67,
+      "pct_le_256": 100.0
+    },
+    "text_segmented_token_count": {
+      "mean": 36.39,
+      "std": 20.48,
+      "min": 2,
+      "p25": 23.0,
+      "p50": 30.0,
+      "p75": 43.0,
+      "p90": 64.0,
+      "p95": 79.0,
+      "p99": 108.0,
+      "max": 201,
+      "pct_le_64": 90.06,
+      "pct_le_128": 99.65,
+      "pct_le_256": 100.0
+    }
+  },
+  "linguistic_phenomena": {
+    "negation_reviews": 7046,
+    "negation_pct": 63.35,
+    "contrast_reviews": 3091,
+    "contrast_pct": 27.79,
+    "teencode_reviews": 7859,
+    "teencode_pct": 70.66,
+    "top_25_teencode_terms": [
+      {
+        "term": "ko",
+        "count": 2948
+      },
+      {
+        "term": "ok",
+        "count": 2797
+      },
+      {
+        "term": "k",
+        "count": 1753
+      },
+      {
+        "term": "đc",
+        "count": 1560
+      },
+      {
+        "term": "sài",
+        "count": 1184
+      },
+      {
+        "term": "dc",
+        "count": 720
+      },
+      {
+        "term": "đt",
+        "count": 645
+      },
+      {
+        "term": "tgdd",
+        "count": 579
+      },
+      {
+        "term": "cam",
+        "count": 519
+      },
+      {
+        "term": "rất ok",
+        "count": 480
+      },
+      {
+        "term": "tuột",
+        "count": 333
+      },
+      {
+        "term": "vs",
+        "count": 324
+      },
+      {
+        "term": "fb",
+        "count": 257
+      },
+      {
+        "term": "sp",
+        "count": 247
+      },
+      {
+        "term": "ko có",
+        "count": 224
+      },
+      {
+        "term": "dt",
+        "count": 208
+      },
+      {
+        "term": "tgdđ",
+        "count": 202
+      },
+      {
+        "term": "r",
+        "count": 176
+      },
+      {
+        "term": "j",
+        "count": 172
+      },
+      {
+        "term": "nv",
+        "count": 169
+      },
+      {
+        "term": "v",
+        "count": 164
+      },
+      {
+        "term": "quá ok",
+        "count": 160
+      },
+      {
+        "term": "oke",
+        "count": 153
+      },
+      {
+        "term": "bin",
+        "count": 150
+      },
+      {
+        "term": "sd",
+        "count": 131
+      }
+    ],
+    "emoji_reviews": 540,
+    "emoji_pct": 4.86,
+    "emoji_token_counts": {
+      "emoji_pos": 823,
+      "emoji_neg": 202,
+      "emoji_neu": 45
+    }
+  },
+  "aspect_cooccurrence_matrix": {
+    "aspects": [
+      "BATTERY",
+      "CAMERA",
+      "DESIGN",
+      "FEATURES",
+      "GENERAL",
+      "PERFORMANCE",
+      "PRICE",
+      "SCREEN",
+      "SER&ACC",
+      "STORAGE"
+    ],
+    "counts": [
+      [
+        5122,
+        1823,
+        982,
+        1633,
+        3296,
+        2972,
+        1385,
+        774,
+        1200,
+        66
+      ],
+      [
+        1823,
+        3030,
+        731,
+        1077,
+        1965,
+        1926,
+        930,
+        548,
+        723,
+        59
+      ],
+      [
+        982,
+        731,
+        1963,
+        562,
+        1110,
+        1094,
+        575,
+        344,
+        569,
+        42
+      ],
+      [
+        1633,
+        1077,
+        562,
+        3734,
+        2183,
+        1823,
+        862,
+        506,
+        770,
+        34
+      ],
+      [
+        3296,
+        1965,
+        1110,
+        2183,
+        6936,
+        3648,
+        2289,
+        826,
+        1864,
+        86
+      ],
+      [
+        2972,
+        1926,
+        1094,
+        1823,
+        3648,
+        5894,
+        1629,
+        736,
+        1350,
+        91
+      ],
+      [
+        1385,
+        930,
+        575,
+        862,
+        2289,
+        1629,
+        2882,
+        401,
+        769,
+        46
+      ],
+      [
+        774,
+        548,
+        344,
+        506,
+        826,
+        736,
+        401,
+        1339,
+        309,
+        23
+      ],
+      [
+        1200,
+        723,
+        569,
+        770,
+        1864,
+        1350,
+        769,
+        309,
+        2878,
+        33
+      ],
+      [
+        66,
+        59,
+        42,
+        34,
+        86,
+        91,
+        46,
+        23,
+        33,
+        132
+      ]
+    ]
+  }
+}
