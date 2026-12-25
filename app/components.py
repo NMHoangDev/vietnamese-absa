@@ -42,19 +42,6 @@ except Exception:
 # ---------------------------------------------------------------------------
 # Semantic Visual Tokens & Aspect Metadata
 # ---------------------------------------------------------------------------
-ASPECT_ICONS: Dict[str, str] = {
-    "BATTERY": "🔋",
-    "CAMERA": "📷",
-    "DESIGN": "✨",
-    "FEATURES": "⚙️",
-    "GENERAL": "📱",
-    "PERFORMANCE": "⚡",
-    "PRICE": "💰",
-    "SCREEN": "🖥️",
-    "SER&ACC": "🎧",
-    "STORAGE": "💾",
-}
-
 POLARITY_STYLE: Dict[str, Dict[str, str]] = {
     "Positive": {
         "label_vi": "Tích cực",
@@ -79,14 +66,14 @@ POLARITY_STYLE: Dict[str, Dict[str, str]] = {
         "bg": "#FEF2F2",
         "text": "#B91C1C",
         "border": "#FCA5A5",
-        "bar": "#EF4444",
+        "bar": "#F47B72",
         "rgb": "239, 68, 68",
         "dot": "#DC2626",
     },
     "None": {
         "label_vi": "Không đề cập",
         "bg": "#F8FAFC",
-        "text": "#64748B",
+        "text": "#475569",
         "border": "#CBD5E1",
         "bar": "#94A3B8",
         "rgb": "99, 102, 241",
@@ -97,7 +84,7 @@ POLARITY_STYLE: Dict[str, Dict[str, str]] = {
 TIER_COLORS: Dict[int, Dict[str, str]] = {
     1: {"accent": "#475569", "soft": "#F1F5F9", "border": "#CBD5E1", "tag": "Tầng 1 · Classical"},
     2: {"accent": "#0369A1", "soft": "#F0F9FF", "border": "#BAE6FD", "tag": "Tầng 2 · Deep Seq"},
-    3: {"accent": "#4338CA", "soft": "#EEF2FF", "border": "#C7D2FE", "tag": "Tầng 3 · Transformer"},
+    3: {"accent": "#125B57", "soft": "#E8F5F2", "border": "#B5DCD4", "tag": "Tầng 3 · Transformer"},
 }
 
 
@@ -107,42 +94,42 @@ TIER_COLORS: Dict[int, Dict[str, str]] = {
 CHALLENGE_PRESETS: List[Dict[str, str]] = [
     {
         "id": "contrast",
-        "title": "1. Mệnh đề tương phản",
+        "title": "Tương phản",
         "tag": "Contrasting",
         "hint": "Kiểm tra khả năng tách cực tính trái ngược quanh từ 'nhưng'",
         "text": "Pin trâu, màn đẹp nhưng camera chụp đêm quá tệ",
     },
     {
         "id": "negation",
-        "title": "2. Phủ định & Sắc thái ẩn",
+        "title": "Phủ định",
         "tag": "Negation",
-        "hint": "Phủ định kép 'không hề nóng' (+) đối lập 'sạc không nhanh' (-)",
+        "hint": "Cụm 'không hề nóng' (+) đối lập 'sạc không nhanh' (-)",
         "text": "Máy không hề nóng khi chơi game, nhưng sạc không nhanh như quảng cáo và giá cũng không rẻ",
     },
     {
         "id": "teencode",
-        "title": "3. Teencode & Tiếng lóng",
+        "title": "Teencode",
         "tag": "Teencode/Slang",
         "hint": "Đánh giá pipeline chuẩn hóa đt/cx/đc/okela/nhg/cam/nv/tgdd/ko + emoji",
         "text": "Đt xài cx đc, pin okela lắm nhg cam chụp hơi mờ vs nv tgdd tư vấn ko nhiệt tình lắm 😭",
     },
     {
         "id": "implicit",
-        "title": "4. Giá & Dịch vụ hàm ý",
+        "title": "Hàm ý",
         "tag": "Implicit",
         "hint": "Không nhắc thẳng từ 'giá'/'dịch vụ' nhưng hàm ý PRICE & SER&ACC",
         "text": "Bỏ ra hơn 20 củ mà mới dùng 2 tuần đã lỗi cảm ứng, đem ra bảo hành hẹn tới hẹn lui cả tháng",
     },
     {
         "id": "multi_aspect",
-        "title": "5. Đa khía cạnh mật độ cao",
+        "title": "Đa khía cạnh",
         "tag": "Multi-Aspect",
         "hint": "Cùng lúc 7 khía cạnh: DESIGN, SCREEN, PERFORMANCE, STORAGE, BATTERY, FEATURES, PRICE",
         "text": "Thiết kế sang trọng, màn hình 120Hz siêu mượt, chip mạnh chơi game mát, bộ nhớ 256GB thoải mái, pin trụ cả ngày, chỉ tiếc loa hơi nhỏ và giá hơi chát",
     },
     {
         "id": "neutral_mixed",
-        "title": "6. Trung lập / Hỗn hợp",
+        "title": "Trung lập",
         "tag": "Neutral/Mixed",
         "hint": "Kiểm thử lớp hiếm Neutral ('bình thường', 'tạm ổn', 'vừa đủ')",
         "text": "Sản phẩm ở mức bình thường trong tầm giá, màn hình tạm ổn, pin dùng văn phòng vừa đủ, chụp ảnh ban ngày rõ nhưng không có gì nổi bật",
@@ -164,119 +151,75 @@ def inject_custom_css() -> None:
     render_html(
         """
         <style>
-        @import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600&display=swap');
-
-        :root {
-            --bg-page: #F8FAFC;
-            --bg-card: #FFFFFF;
-            --text-primary: #0F172A;
-            --text-secondary: #475569;
-            --text-muted: #64748B;
-            --border-subtle: #E2E8F0;
-            --brand-primary: #1E3A8A;
-            --brand-accent: #4338CA;
+        .project-name {
+            display:flex; align-items:center; gap:12px; font-size:1.22rem;
+            font-weight:700; letter-spacing:-.03em; padding:0 0 24px;
+            border-bottom:1px solid #354460; margin-bottom:6px;
         }
-
-        html, body, [class*="css"] {
-            font-family: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-            color: var(--text-primary);
+        .project-name small {
+            display:block; font-size:.84rem; font-weight:400; color:#BDCCE3;
+            letter-spacing:0; margin-top:2px;
         }
-
-        .stApp {
-            background-color: #F8FAFC;
+        .project-symbol {
+            display:flex; align-items:center; justify-content:center; gap:3px;
+            height:42px; width:42px; background:#355EDB; border-radius:12px;
         }
-
-        .block-container {
-            padding-top: 1.4rem !important;
-            padding-bottom: 3rem !important;
-            max-width: 1360px !important;
+        .project-symbol i {width:3px; height:12px; background:white; border-radius:3px}
+        .project-symbol i:nth-child(2) {height:25px}
+        .project-symbol i:nth-child(3) {height:18px}
+        .family {color:#C7D4E8; font-size:.9rem; padding:14px 0; border-top:1px solid #354460}
+        .family strong {display:block; color:white; font-size:1rem; margin:5px 0 0 24px}
+        .st-key-review_panel {
+            background:#fff; border:1px solid #DCE3EF; padding:18px 22px;
+            border-radius:16px; box-shadow:0 3px 12px #112D6108; margin-top:8px;
         }
-
-        /* Hero Banner */
-        .absa-hero {
-            background: linear-gradient(135deg, #0F172A 0%, #1E293B 55%, #1E3A8A 100%);
-            border-radius: 14px;
-            padding: 1.5rem 1.75rem;
-            color: #F8FAFC;
-            margin-bottom: 1.2rem;
-            border: 1px solid rgba(148, 163, 184, 0.2);
-            box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+        .st-key-review_panel textarea {font-size:1.1rem; line-height:1.55; padding:14px}
+        .st-key-samples button {
+            border-radius:20px; padding:4px 12px; min-height:32px;
         }
-        .absa-hero-eyebrow {
-            font-size: 0.74rem;
-            font-weight: 600;
-            letter-spacing: 0.08em;
-            text-transform: uppercase;
-            color: #93C5FD;
-            margin-bottom: 0.35rem;
+        .st-key-samples button p {font-size:.9rem}
+        .st-key-samples button[kind="secondary"] {background:#F2F5FA; color:#354966; border:1px solid transparent}
+        .st-key-samples button:hover {border-color:#3459CD}
+        .result-title {
+            display:flex; justify-content:space-between; align-items:baseline;
+            flex-wrap:wrap; gap:6px; margin:10px 0 14px;
         }
-        .absa-hero-title {
-            font-size: 1.58rem;
-            font-weight: 700;
-            line-height: 1.28;
-            margin: 0 0 0.45rem 0;
-            color: #FFFFFF;
+        .result-title strong {font-size:1.3rem; letter-spacing:-.02em}
+        .result-title span {color:#50617B; font-size:.94rem}
+        .results {border:1px solid #D9E1EE; border-radius:14px; background:white; margin-bottom:16px}
+        .results table {border-collapse:collapse; width:100%; white-space:nowrap; font-size:.96rem; margin:0}
+        .results .mobile-model {display:none}
+        .results th, .results td {padding:16px; border:0; text-align:left; color:#182942}
+        .results th {background:#EDF2FA; font-weight:650}
+        .results tr + tr, .results tbody {border-top:1px solid #E6EBF3}
+        .results small {display:block; color:#536583; font-size:.82rem; font-weight:400; margin-top:3px}
+        .results .score {display:inline-flex; align-items:center; gap:8px; font-variant-numeric:tabular-nums;
+            font-weight:600; font-size:.9rem; padding:5px 10px; border-radius:7px}
+        .results .score span {font-weight:400; border-left:1px solid #16274030; padding-left:8px}
+        .results .diff {background:#FFFAEF}
+        .results tbody tr:hover {background:#F3F7FF}
+        @media(max-width:760px) {
+            .st-key-review_panel {padding:12px}
+            .results thead {position:absolute; clip-path:inset(50%); width:1px; height:1px; overflow:hidden}
+            .results table, .results tbody, .results tr {display:block}
+            .results td {display:flex; align-items:center; justify-content:space-between; padding:6px 12px; flex-wrap:wrap}
+            .results td:first-child {background:#EDF2FA; padding:10px 12px}
+            .results td:last-child {padding-bottom:12px}
+            .results .mobile-model {display:block; font-size:.88rem}
         }
-        .absa-hero-sub {
-            font-size: 0.9rem;
-            color: #CBD5E1;
-            line-height: 1.5;
-            margin: 0 0 0.85rem 0;
-            max-width: 960px;
+        .absa-card, .attn-box, .kpi-card, .absa-table {
+            color: #192D35;
+            overflow-wrap: anywhere;
         }
-        .absa-status-row {
-            display: flex;
+        .absa-card-header, .aspect-pred-top, .attn-header {
             flex-wrap: wrap;
-            gap: 0.5rem;
-            align-items: center;
         }
-        .absa-status-chip {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.38rem;
-            padding: 0.24rem 0.65rem;
-            border-radius: 999px;
-            font-size: 0.76rem;
-            font-weight: 500;
-            background: rgba(255, 255, 255, 0.1);
-            border: 1px solid rgba(255, 255, 255, 0.16);
-            color: #E2E8F0;
-        }
-        .absa-status-dot {
-            width: 7px;
-            height: 7px;
-            border-radius: 50%;
-            display: inline-block;
-        }
-
-        /* Clean Tabs */
-        .stTabs [data-baseweb="tab-list"] {
-            gap: 0.35rem;
-            background: #FFFFFF;
-            padding: 0.35rem;
-            border-radius: 12px;
-            border: 1px solid #E2E8F0;
-            box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03);
-        }
-        .stTabs [data-baseweb="tab"] {
-            border-radius: 8px;
-            padding: 0.52rem 1rem;
-            font-weight: 600;
-            font-size: 0.88rem;
-            color: #475569;
-        }
-        .stTabs [aria-selected="true"] {
-            background: #EEF2FF !important;
-            color: #3730A3 !important;
-        }
-
         /* Subtle Cards */
         .absa-card {
             background: #FFFFFF;
             border: 1px solid #E2E8F0;
-            border-radius: 12px;
+            border-radius: 6px;
             padding: 1rem 1.15rem;
-            box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
             margin-bottom: 0.9rem;
         }
         .absa-card-header {
@@ -290,7 +233,7 @@ def inject_custom_css() -> None:
         }
         .absa-tier-badge {
             display: inline-block;
-            font-size: 0.7rem;
+            font-size:0.82rem;
             font-weight: 700;
             letter-spacing: 0.04em;
             text-transform: uppercase;
@@ -305,16 +248,16 @@ def inject_custom_css() -> None:
             margin: 0;
         }
         .absa-card-arch {
-            font-size: 0.75rem;
-            color: #64748B;
+            font-size:0.82rem;
+            color: #475569;
             margin-top: 0.18rem;
         }
         .absa-latency-pill {
             font-family: 'JetBrains Mono', monospace;
-            font-size: 0.74rem;
+            font-size:0.82rem;
             font-weight: 600;
             padding: 0.2rem 0.52rem;
-            border-radius: 999px;
+            border-radius: 6px;
             background: #F1F5F9;
             color: #334155;
             white-space: nowrap;
@@ -327,8 +270,8 @@ def inject_custom_css() -> None:
             align-items: center;
             gap: 0.35rem;
             padding: 0.22rem 0.62rem;
-            border-radius: 999px;
-            font-size: 0.78rem;
+            border-radius: 6px;
+            font-size:0.82rem;
             font-weight: 600;
             border: 1px solid transparent;
             line-height: 1.3;
@@ -362,26 +305,26 @@ def inject_custom_css() -> None:
         }
         .aspect-code-sub {
             font-family: 'JetBrains Mono', monospace;
-            font-size: 0.7rem;
-            color: #64748B;
+            font-size:0.82rem;
+            color: #475569;
             margin-left: 0.25rem;
         }
         .conf-bar-track {
             width: 100%;
             height: 6px;
-            border-radius: 999px;
+            border-radius: 6px;
             background: #E2E8F0;
             overflow: hidden;
         }
         .conf-bar-fill {
             height: 100%;
-            border-radius: 999px;
+            border-radius: 6px;
         }
         .conf-meta-row {
             display: flex;
             justify-content: space-between;
-            font-size: 0.71rem;
-            color: #64748B;
+            font-size:0.82rem;
+            color: #475569;
             margin-top: 0.24rem;
             font-family: 'JetBrains Mono', monospace;
         }
@@ -396,15 +339,15 @@ def inject_custom_css() -> None:
         .pipe-stage {
             background: #F8FAFC;
             border: 1px solid #E2E8F0;
-            border-radius: 10px;
+            border-radius: 6px;
             padding: 0.72rem 0.85rem;
         }
         .pipe-stage-changed {
             background: #F5F7FF;
-            border-color: #C7D2FE;
+            border-color: #B5DCD4;
         }
         .pipe-stage-title {
-            font-size: 0.74rem;
+            font-size:0.82rem;
             font-weight: 700;
             color: #334155;
             text-transform: uppercase;
@@ -423,14 +366,14 @@ def inject_custom_css() -> None:
             border: 1px solid #E2E8F0;
         }
         .pipe-stage-note {
-            font-size: 0.73rem;
-            color: #64748B;
+            font-size:0.82rem;
+            color: #475569;
             margin-top: 0.35rem;
         }
         .compound-tok {
-            background: #EEF2FF;
-            color: #3730A3;
-            border: 1px solid #C7D2FE;
+            background: #E8F5F2;
+            color: #114F4C;
+            border: 1px solid #B5DCD4;
             border-radius: 4px;
             padding: 0.05rem 0.26rem;
             font-weight: 600;
@@ -440,8 +383,8 @@ def inject_custom_css() -> None:
             align-items: center;
             gap: 0.28rem;
             padding: 0.18rem 0.55rem;
-            border-radius: 999px;
-            font-size: 0.75rem;
+            border-radius: 6px;
+            font-size:0.82rem;
             font-weight: 600;
             margin: 0.15rem 0.25rem 0.15rem 0;
         }
@@ -450,10 +393,9 @@ def inject_custom_css() -> None:
         .attn-box {
             background: #FFFFFF;
             border: 1px solid #E2E8F0;
-            border-radius: 12px;
+            border-radius: 6px;
             padding: 0.95rem 1.1rem;
             margin-bottom: 0.85rem;
-            box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03);
         }
         .attn-header {
             display: flex;
@@ -491,20 +433,25 @@ def inject_custom_css() -> None:
         }
         .attn-token-w {
             font-family: 'JetBrains Mono', monospace;
-            font-size: 0.64rem;
-            opacity: 0.82;
+            font-size: 0.8rem;
+
             margin-top: 0.04rem;
         }
 
         /* Comparison Matrix Table */
+        .table-scroll {
+            overflow-x: auto;
+        }
         .absa-table {
+            min-width: 36rem;
+            overflow-wrap: normal;
             width: 100%;
             border-collapse: separate;
             border-spacing: 0;
             font-size: 0.84rem;
             background: #FFFFFF;
             border: 1px solid #E2E8F0;
-            border-radius: 10px;
+            border-radius: 6px;
             overflow: hidden;
         }
         .absa-table th {
@@ -514,7 +461,7 @@ def inject_custom_css() -> None:
             text-align: left;
             padding: 0.62rem 0.78rem;
             border-bottom: 1px solid #E2E8F0;
-            font-size: 0.78rem;
+            font-size:0.82rem;
             text-transform: uppercase;
             letter-spacing: 0.03em;
         }
@@ -542,14 +489,13 @@ def inject_custom_css() -> None:
             border: 1px solid #E2E8F0;
             border-radius: 11px;
             padding: 0.85rem 1rem;
-            box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03);
         }
         .kpi-label {
-            font-size: 0.74rem;
+            font-size:0.82rem;
             font-weight: 600;
             text-transform: uppercase;
             letter-spacing: 0.04em;
-            color: #64748B;
+            color: #475569;
         }
         .kpi-value {
             font-family: 'JetBrains Mono', monospace;
@@ -559,21 +505,10 @@ def inject_custom_css() -> None:
             margin: 0.22rem 0 0.12rem 0;
         }
         .kpi-sub {
-            font-size: 0.74rem;
+            font-size:0.82rem;
             color: #475569;
         }
 
-        /* Preset Buttons Polish */
-        div.stButton > button {
-            border-radius: 9px;
-            font-weight: 500;
-            border: 1px solid #CBD5E1;
-            transition: all 0.15s ease;
-        }
-        div.stButton > button:hover {
-            border-color: #4338CA;
-            color: #3730A3;
-        }
         </style>
         """
     )
@@ -596,7 +531,7 @@ def sentiment_pill_html(
     lbl_text = f"{label} ({style['label_vi']})" if show_vi else label
     text_parts.append(html.escape(lbl_text))
     if confidence is not None:
-        text_parts.append(f"<span style='opacity:0.8;font-family:JetBrains Mono,monospace;'>{confidence*100:.0f}%</span>")
+        text_parts.append(f"<span style='font-family:JetBrains Mono,monospace;'>{confidence*100:.0f}%</span>")
     inner = " · ".join(text_parts)
     return (
         f"<span class='sentiment-pill' style='background:{style['bg']};"
@@ -607,56 +542,14 @@ def sentiment_pill_html(
 
 
 def format_aspect_display(aspect: str) -> str:
-    """Format aspect with icon and Vietnamese display name."""
-    icon = ASPECT_ICONS.get(aspect, "•")
+    """Format aspect with Vietnamese display name."""
     vi = ASPECT_VI_NAMES.get(aspect, aspect)
-    return f"{icon} {vi} ({aspect})"
+    return f"{vi} ({aspect})"
 
 
 # ---------------------------------------------------------------------------
 # Header & Pipeline Inspector
 # ---------------------------------------------------------------------------
-def render_hero_header(
-    model_status: Dict[str, Dict[str, Any]],
-    device: str = "cpu",
-) -> None:
-    """Render the academic project header with live checkpoint readiness chips."""
-    chips: List[str] = []
-    for key in ("classical_svm", "classical_logreg", "bilstm_attention", "phobert_multitask"):
-        info = model_status.get(key)
-        if not info:
-            continue
-        ready = info.get("exists", False)
-        dot_color = "#34D399" if ready else "#FBBF24"
-        state_txt = "Sẵn sàng" if ready else "Chưa có checkpoint"
-        chips.append(
-            f"<span class='absa-status-chip'>"
-            f"<span class='absa-status-dot' style='background:{dot_color};'></span>"
-            f"{html.escape(info['short_name'])}: {state_txt}</span>"
-        )
-    chips.append(
-        f"<span class='absa-status-chip'>"
-        f"<span class='absa-status-dot' style='background:#60A5FA;'></span>"
-        f"Device: {html.escape(device.upper())}</span>"
-    )
-
-    render_html(
-        f"""
-        <div class="absa-hero">
-            <div class="absa-hero-eyebrow">Đồ án cuối kỳ Xử lý Ngôn ngữ Tự nhiên Thuần (Pure-NLP) · Bộ dữ liệu UIT-ViSFD (11,122 đánh giá)</div>
-            <div class="absa-hero-title">Phân tích Cảm xúc theo Khía cạnh Tiếng Việt (Vietnamese ABSA)</div>
-            <div class="absa-hero-sub">
-                So sánh tiến hóa 3 tầng mô hình NLP trên 10 khía cạnh × 4 nhãn cực tính:
-                <strong>Tầng 1 (TF-IDF + SVM/LogReg 2-Stage)</strong> →
-                <strong>Tầng 2 (BiLSTM + Aspect-Aware Attention)</strong> →
-                <strong>Tầng 3 (PhoBERT Multi-Task)</strong>, kèm phân tích giải thích mô hình &amp; lỗi ngôn ngữ học.
-            </div>
-            <div class="absa-status-row">{''.join(chips)}</div>
-        </div>
-        """
-    )
-
-
 def _highlight_compounds(segmented_text: str) -> str:
     """Highlight underscore Vietnamese compound tokens (`màn_hình`) inside segmented output."""
     parts: List[str] = []
@@ -674,7 +567,7 @@ def render_preprocessing_inspector(prep: Dict[str, Any]) -> None:
     badges: List[str] = []
     for item in prep.get("detected_teencode", []):
         badges.append(
-            f"<span class='marker-chip' style='background:#EEF2FF;color:#3730A3;border:1px solid #C7D2FE;'>"
+            f"<span class='marker-chip' style='background:#E8F5F2;color:#114F4C;border:1px solid #B5DCD4;'>"
             f"Teencode: {html.escape(item['original'])} → {html.escape(item['normalized'])}</span>"
         )
     for item in prep.get("detected_elongations", []):
@@ -715,7 +608,7 @@ def render_preprocessing_inspector(prep: Dict[str, Any]) -> None:
             f"""
             <div class="pipe-stage {changed_cls}">
                 <div class="pipe-stage-title">{html.escape(step.get('title', ''))}</div>
-                <div class="pipe-stage-text">{body_html or '<span style="color:#94A3B8;">(trống)</span>'}</div>
+                <div class="pipe-stage-text">{body_html or '<span style="color:#475569;">(trống)</span>'}</div>
                 <div class="pipe-stage-note">{html.escape(step.get('notes', ''))}</div>
             </div>
             """
@@ -726,7 +619,7 @@ def render_preprocessing_inspector(prep: Dict[str, Any]) -> None:
         <div class="absa-card">
             <div class="absa-card-header" style="margin-bottom:0.55rem;">
                 <div>
-                    <div class="absa-card-title">🔬 Bộ kiểm tra tiền xử lý Pure-NLP (Preprocessing Pipeline Inspector)</div>
+                    <div class="absa-card-title">Chuẩn hóa và tách từ</div>
                     <div class="absa-card-arch">Theo dõi chính xác biến đổi từ văn bản thô → chuẩn hóa Unicode/Teencode → tách từ ghép tiếng Việt (<code>pyvi</code>)</div>
                 </div>
                 <span class="absa-latency-pill">{prep.get('latency_ms', 0.0):.2f} ms</span>
@@ -766,8 +659,8 @@ def render_tier_card(model_result: Dict[str, Any]) -> None:
         err = html.escape(model_result.get("error") or "Checkpoint chưa sẵn sàng.")
         body_html = f"""
         <div style="background:#FFFBEB;border:1px dashed #FCD34D;border-radius:9px;padding:0.85rem;color:#92400E;font-size:0.84rem;">
-            <strong>⏳ Mô hình chưa sẵn sàng</strong><br/>
-            <span style="font-size:0.79rem;">{err}</span>
+            <strong>Mô hình chưa sẵn sàng</strong><br/>
+            <span style="font-size:0.82rem;">{err}</span>
         </div>
         </div>
         """
@@ -777,7 +670,7 @@ def render_tier_card(model_result: Dict[str, Any]) -> None:
     active = model_result.get("active_aspects", [])
     if not active:
         body_html = """
-        <div style="background:#F8FAFC;border:1px solid #E2E8F0;border-radius:9px;padding:0.9rem;text-align:center;color:#64748B;font-size:0.84rem;">
+        <div style="background:#F8FAFC;border:1px solid #E2E8F0;border-radius:9px;padding:0.9rem;text-align:center;color:#475569;font-size:0.84rem;">
             Không phát hiện khía cạnh nổi bật (tất cả 10 khía cạnh dự đoán <code>None</code>).
         </div>
         </div>
@@ -791,7 +684,6 @@ def render_tier_card(model_result: Dict[str, Any]) -> None:
             conf = float(item["confidence"])
             probs = item.get("probs", [0.0, 0.0, 0.0, 0.0])
             style = POLARITY_STYLE.get(lbl, POLARITY_STYLE["None"])
-            icon = ASPECT_ICONS.get(asp, "•")
             vi_name = ASPECT_VI_NAMES.get(asp, asp)
             pill = sentiment_pill_html(lbl, show_vi=True)
             rows_html.append(
@@ -799,7 +691,7 @@ def render_tier_card(model_result: Dict[str, Any]) -> None:
                 <div class="aspect-pred-row">
                     <div class="aspect-pred-top">
                         <div>
-                            <span class="aspect-name-label">{icon} {html.escape(vi_name)}</span>
+                            <span class="aspect-name-label">{html.escape(vi_name)}</span>
                             <span class="aspect-code-sub">{html.escape(asp)}</span>
                         </div>
                         {pill}
@@ -825,7 +717,7 @@ def render_tier_card(model_result: Dict[str, Any]) -> None:
             probs = p.get("probs", [1.0, 0.0, 0.0, 0.0])
             table_rows.append(
                 {
-                    "Khía cạnh": f"{ASPECT_ICONS.get(asp, '')} {asp}",
+                    "Khía cạnh": f"{asp}",
                     "Nhãn": p.get("label", "None"),
                     "None": f"{probs[0]*100:.1f}%",
                     "Negative": f"{probs[1]*100:.1f}%",
@@ -843,64 +735,50 @@ def render_cross_tier_matrix(
 ) -> None:
     """Render a compact cross-tier matrix highlighting consensus vs disagreement across tiers."""
     ok_keys = [k for k in model_keys if models_out.get(k, {}).get("status") == "ok"]
-    if len(ok_keys) < 2:
+    if not ok_keys:
         return
 
-    active_aspects = [asp for asp in ASPECTS if consensus.get(asp, {}).get("any_active")]
-    if not active_aspects:
+    aspects = [asp for asp in ASPECTS if consensus.get(asp, {}).get("any_active")]
+    if not aspects:
+        st.info("Các mô hình chưa phát hiện khía cạnh nào trong đánh giá này.")
         return
 
     headers = "".join(
-        f"<th>{html.escape(models_out[k].get('short_name', k))}</th>" for k in ok_keys
+        f"<th scope='col'>{html.escape(models_out[k]['short_name'])}"
+        f"<small>{models_out[k]['latency_ms']:.1f} ms</small></th>"
+        for k in ok_keys
     )
-    rows_html: List[str] = []
-    for asp in active_aspects:
-        disagree = consensus.get(asp, {}).get("disagreement", False)
-        row_cls = "row-disagree" if disagree else ""
+    rows = []
+    for asp in aspects:
+        disagree = consensus[asp].get("disagreement", False)
         cells = []
-        for k in ok_keys:
-            pred = models_out[k]["predictions"][asp]
+        for key in ok_keys:
+            pred = models_out[key]["predictions"][asp]
+            style = POLARITY_STYLE[pred["label"]]
+            score = f"<span>{pred['confidence']:.1%}</span>" if pred["label_id"] else ""
             cells.append(
-                f"<td>{sentiment_pill_html(pred['label'], confidence=pred['confidence'] if pred['label_id'] > 0 else None)}</td>"
+                f"<td><div class='mobile-model'>{html.escape(models_out[key]['short_name'])}"
+                f"<small>{models_out[key]['latency_ms']:.1f} ms</small></div>"
+                f"<div class='score' style='background:{style['bg']};color:{style['text']}'>"
+                f"{style['label_vi']}{score}</div></td>"
             )
-        status_badge = (
-            "<span style='color:#B45309;font-weight:600;font-size:0.78rem;'>⚡ Khác biệt giữa các tầng</span>"
-            if disagree
-            else "<span style='color:#047857;font-weight:600;font-size:0.78rem;'>✓ Đồng thuận</span>"
-        )
-        rows_html.append(
-            f"<tr class='{row_cls}'>"
-            f"<td><strong>{ASPECT_ICONS.get(asp, '')} {html.escape(ASPECT_VI_NAMES.get(asp, asp))}</strong> "
-            f"<span class='aspect-code-sub'>{html.escape(asp)}</span></td>"
-            f"{''.join(cells)}"
-            f"<td>{status_badge}</td>"
-            f"</tr>"
+        note = "<small>Dự đoán khác nhau</small>" if disagree else ""
+        row_class = "diff" if disagree else ""
+        rows.append(
+            f'<tr class="{row_class}"><td><strong>{html.escape(ASPECT_VI_NAMES.get(asp, asp))}</strong>'
+            f'{note}</td>{"".join(cells)}</tr>'
         )
 
-    render_html(
-        f"""
-        <div class="absa-card">
-            <div class="absa-card-header" style="margin-bottom:0.65rem;">
-                <div>
-                    <div class="absa-card-title">⚖️ Ma trận đối chiếu nhanh giữa các tầng mô hình</div>
-                    <div class="absa-card-arch">Hàng nền vàng đánh dấu khía cạnh mà Tầng 1 / Tầng 2 / Tầng 3 dự đoán khác nhau</div>
-                </div>
-            </div>
-            <table class="absa-table">
-                <thead>
-                    <tr>
-                        <th>Khía cạnh</th>
-                        {headers}
-                        <th>Trạng thái</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    {''.join(rows_html)}
-                </tbody>
+    render_html(f"""
+        <div class="result-title"><strong>So sánh dự đoán</strong>
+        <span>{len(aspects)} khía cạnh &nbsp; · &nbsp; {len(ok_keys)} mô hình</span></div>
+        <div class="table-scroll results">
+            <table aria-label="Cảm xúc và độ tin cậy theo khía cạnh">
+                <thead><tr><th scope="col">Khía cạnh<small>Điện thoại</small></th>{headers}</tr></thead>
+                <tbody>{"".join(rows)}</tbody>
             </table>
         </div>
-        """
-    )
+    """)
 
 
 # ---------------------------------------------------------------------------
@@ -921,7 +799,7 @@ def render_token_attention_heatmap(
         return
 
     style = POLARITY_STYLE.get(label, POLARITY_STYLE["None"])
-    rgb = style["rgb"] if label != "None" else "79, 70, 229"
+    rgb = style["rgb"]
     max_w = max(weights) if weights else 1.0
     max_w = max(max_w, 1e-6)
 
@@ -939,9 +817,9 @@ def render_token_attention_heatmap(
     token_spans: List[str] = []
     for tok, w in zip(tokens, weights):
         rel = min(1.0, max(0.0, float(w) / max_w))
-        alpha = 0.04 + 0.72 * (rel ** 0.85)
+        alpha = 0.04 + 0.50 * (rel ** 0.85)
         border_alpha = 0.12 + 0.65 * rel
-        text_color = "#FFFFFF" if alpha > 0.58 else "#0F172A"
+        text_color = "#08151C"
         weight_pct = f"{w*100:.1f}%"
         display_tok = tok.replace("_", " ")
         title_attr = html.escape(f"Token: {tok} | Attention: {w*100:.2f}%")
@@ -976,7 +854,7 @@ def render_token_attention_heatmap(
                 </div>
             </div>
             <div class="attn-tokens-wrap">{''.join(token_spans)}</div>
-            <div style="margin-top:0.55rem;font-size:0.78rem;color:#475569;">
+            <div style="margin-top:0.55rem;font-size:0.82rem;color:#475569;">
                 <strong>Từ khóa tập trung cao nhất:</strong> {''.join(top_chips)}
             </div>
         </div>
@@ -1010,7 +888,7 @@ def build_attention_comparison_chart(
                 name=name_b,
                 x=labels,
                 y=[w * 100 for w in weights_b],
-                marker_color="#4F46E5",
+                marker_color="#14746B",
             )
         )
         fig.update_layout(
@@ -1022,6 +900,7 @@ def build_attention_comparison_chart(
             margin=dict(l=40, r=20, t=48, b=65),
             legend=dict(orientation="h", yanchor="bottom", y=1.02, xanchor="right", x=1),
             plot_bgcolor="#FFFFFF",
+            font=dict(color="#192D35"),
             paper_bgcolor="#FFFFFF",
         )
         return fig
@@ -1044,7 +923,7 @@ def build_tfidf_features_chart(
         for it in top_items
     ]
     vals = [float(it["weight"]) for it in top_items]
-    colors = ["#10B981" if v >= 0 else "#EF4444" for v in vals]
+    colors = ["#10B981" if v >= 0 else "#F47B72" for v in vals]
 
     fig = go.Figure(
         go.Bar(
@@ -1063,6 +942,7 @@ def build_tfidf_features_chart(
         height=max(270, 28 * len(top_items) + 90),
         margin=dict(l=160, r=55, t=46, b=40),
         plot_bgcolor="#FFFFFF",
+        font=dict(color="#192D35"),
         paper_bgcolor="#FFFFFF",
         xaxis=dict(zeroline=True, zerolinecolor="#94A3B8", gridcolor="#F1F5F9"),
     )
@@ -1077,9 +957,9 @@ def build_overall_benchmark_chart(rows: List[Dict[str, Any]]) -> go.Figure:
     models = [r["display_name"] for r in rows]
     metrics_spec = [
         ("ad_micro_f1", "AD Micro-F1", "#94A3B8"),
-        ("ad_macro_f1", "AD Macro-F1", "#64748B"),
+        ("ad_macro_f1", "AD Macro-F1", "#475569"),
         ("polarity_macro_f1", "Polarity Macro-F1", "#0EA5E9"),
-        ("joint_micro_f1", "Joint Micro-F1", "#4F46E5"),
+        ("joint_micro_f1", "Joint Micro-F1", "#14746B"),
         ("joint_macro_f1", "Joint Macro-F1", "#10B981"),
     ]
     fig = go.Figure()
@@ -1093,7 +973,7 @@ def build_overall_benchmark_chart(rows: List[Dict[str, Any]]) -> go.Figure:
                 marker_color=color,
                 text=[f"{v:.1f}%" for v in vals],
                 textposition="outside",
-                textfont=dict(size=10),
+                textfont=dict(size=12),
             )
         )
     fig.update_layout(
@@ -1105,6 +985,7 @@ def build_overall_benchmark_chart(rows: List[Dict[str, Any]]) -> go.Figure:
         margin=dict(l=45, r=20, t=55, b=65),
         legend=dict(orientation="h", yanchor="bottom", y=1.02, xanchor="center", x=0.5),
         plot_bgcolor="#FFFFFF",
+        font=dict(color="#192D35"),
         paper_bgcolor="#FFFFFF",
     )
     return fig
@@ -1136,8 +1017,8 @@ def build_per_aspect_heatmap(rows: List[Dict[str, Any]]) -> go.Figure:
             y=model_names,
             text=text_matrix,
             texttemplate="%{text}",
-            textfont={"size": 11},
-            colorscale="YlGnBu",
+            textfont=dict(size=12, color="#10222A"),
+            colorscale=["#F7FAFC", "#89CABE"],
             zmin=0,
             zmax=100,
             colorbar=dict(title="Joint F1 (%)"),
@@ -1148,6 +1029,7 @@ def build_per_aspect_heatmap(rows: List[Dict[str, Any]]) -> go.Figure:
         height=max(320, 52 * len(model_names) + 140),
         margin=dict(l=170, r=30, t=52, b=70),
         plot_bgcolor="#FFFFFF",
+        font=dict(color="#192D35"),
         paper_bgcolor="#FFFFFF",
     )
     return fig
@@ -1160,7 +1042,7 @@ def build_ablation_chart(ablation_rows: List[Dict[str, Any]], title: str) -> go.
     for key, label, color in (
         ("ad_micro_f1", "AD Micro-F1", "#0EA5E9"),
         ("polarity_macro_f1", "Polarity Macro-F1", "#F59E0B"),
-        ("joint_micro_f1", "Joint Micro-F1", "#4F46E5"),
+        ("joint_micro_f1", "Joint Micro-F1", "#14746B"),
         ("joint_macro_f1", "Joint Macro-F1", "#10B981"),
     ):
         vals = [round(float(r.get(key, 0.0)) * 100.0, 2) for r in ablation_rows]
@@ -1173,7 +1055,7 @@ def build_ablation_chart(ablation_rows: List[Dict[str, Any]], title: str) -> go.
                     marker_color=color,
                     text=[f"{v:.2f}%" for v in vals],
                     textposition="outside",
-                    textfont=dict(size=10),
+                    textfont=dict(size=12),
                 )
             )
     fig.update_layout(
@@ -1185,6 +1067,7 @@ def build_ablation_chart(ablation_rows: List[Dict[str, Any]], title: str) -> go.
         margin=dict(l=45, r=20, t=52, b=95),
         legend=dict(orientation="h", yanchor="bottom", y=1.02, xanchor="center", x=0.5),
         plot_bgcolor="#FFFFFF",
+        font=dict(color="#192D35"),
         paper_bgcolor="#FFFFFF",
     )
     return fig
@@ -1208,7 +1091,8 @@ def build_confusion_matrix_chart(cm: Sequence[Sequence[int]], title: str) -> go.
             y=labels,
             text=text,
             texttemplate="%{text}",
-            colorscale="Blues",
+            textfont=dict(size=12, color="#10222A"),
+            colorscale=["#F7FAFC", "#89CABE"],
             zmin=0,
             zmax=100,
             colorbar=dict(title="Tỷ lệ hàng (%)"),
@@ -1222,6 +1106,7 @@ def build_confusion_matrix_chart(cm: Sequence[Sequence[int]], title: str) -> go.
         height=390,
         margin=dict(l=80, r=30, t=50, b=55),
         plot_bgcolor="#FFFFFF",
+        font=dict(color="#192D35"),
         paper_bgcolor="#FFFFFF",
     )
     return fig
@@ -1235,7 +1120,7 @@ def build_linguistic_slices_chart(
     model_scores: Dict[str, List[float]],
 ) -> go.Figure:
     """Grouped bar chart of Joint Micro-F1 across linguistic slices for all tiers."""
-    palette = ["#64748B", "#0EA5E9", "#4F46E5", "#10B981", "#F59E0B", "#EC4899"]
+    palette = ["#475569", "#0EA5E9", "#14746B", "#10B981", "#F59E0B", "#EC4899"]
     fig = go.Figure()
     for idx, (model_label, scores) in enumerate(model_scores.items()):
         fig.add_trace(
@@ -1246,7 +1131,7 @@ def build_linguistic_slices_chart(
                 marker_color=palette[idx % len(palette)],
                 text=[f"{s*100:.1f}%" for s in scores],
                 textposition="outside",
-                textfont=dict(size=10),
+                textfont=dict(size=12),
             )
         )
     fig.update_layout(
@@ -1258,6 +1143,7 @@ def build_linguistic_slices_chart(
         margin=dict(l=45, r=20, t=52, b=80),
         legend=dict(orientation="h", yanchor="bottom", y=1.02, xanchor="center", x=0.5),
         plot_bgcolor="#FFFFFF",
+        font=dict(color="#192D35"),
         paper_bgcolor="#FFFFFF",
     )
     return fig
@@ -1269,7 +1155,7 @@ def _format_pairs_pills(
 ) -> str:
     """Render aspect#polarity pairs as semantic pills, optionally marking hits/misses vs gold."""
     if not pairs:
-        return "<span style='color:#94A3B8;font-size:0.8rem;'>(None — không phát hiện khía cạnh)</span>"
+        return "<span style='color:#475569;font-size:0.8rem;'>(None — không phát hiện khía cạnh)</span>"
     pills = []
     for asp, pol in pairs.items():
         if pol == "None":
@@ -1279,7 +1165,7 @@ def _format_pairs_pills(
             mark = "✓ " if gold_pairs.get(asp) == pol else "✗ "
         pills.append(sentiment_pill_html(pol, prefix=f"{mark}{asp}"))
     if not pills:
-        return "<span style='color:#94A3B8;font-size:0.8rem;'>(None)</span>"
+        return "<span style='color:#475569;font-size:0.8rem;'>(None)</span>"
     return "<div style='display:flex;flex-wrap:wrap;gap:0.35rem;'>" + "".join(pills) + "</div>"
 
 
@@ -1303,7 +1189,7 @@ def render_error_example_card(example: Dict[str, Any], index_num: int) -> None:
         )
 
     tag_chips = "".join(
-        f"<span class='marker-chip' style='background:#EEF2FF;color:#3730A3;border:1px solid #C7D2FE;'>"
+        f"<span class='marker-chip' style='background:#E8F5F2;color:#114F4C;border:1px solid #B5DCD4;'>"
         f"{html.escape(str(t))}</span>"
         for t in tags
     )
@@ -1322,9 +1208,9 @@ def render_error_example_card(example: Dict[str, Any], index_num: int) -> None:
             m_pairs = parsed_dict
         exact = (m_pairs == gold)
         badge = (
-            "<span style='color:#047857;font-weight:700;font-size:0.75rem;'>✓ Khớp 100%</span>"
+            "<span style='color:#047857;font-weight:700;font-size:0.82rem;'>✓ Khớp 100%</span>"
             if exact
-            else "<span style='color:#DC2626;font-weight:700;font-size:0.75rem;'>✗ Có sai lệch</span>"
+            else "<span style='color:#DC2626;font-weight:700;font-size:0.82rem;'>✗ Có sai lệch</span>"
         )
         model_rows.append(
             f"""
@@ -1344,18 +1230,18 @@ def render_error_example_card(example: Dict[str, Any], index_num: int) -> None:
                 <div>{tag_chips}</div>
             </div>
             <div style="font-size:0.95rem;line-height:1.6;color:#0F172A;background:#F8FAFC;
-                        padding:0.7rem 0.9rem;border-radius:9px;border-left:3px solid #4338CA;margin-bottom:0.75rem;">
+                        padding:0.7rem 0.9rem;border-radius:9px;border-left:3px solid #125B57;margin-bottom:0.75rem;">
                 “{escaped_text}”
             </div>
-            <table class="absa-table">
+            <div class="table-scroll"><table class="absa-table">
                 <tbody>
                     <tr style="background:#F8FAFC;">
-                        <td style="width:210px;font-weight:700;color:#0F172A;">🏷️ Nhãn chuẩn (Gold)</td>
+                        <td style="width:210px;font-weight:700;color:#0F172A;">Nhãn chuẩn (Gold)</td>
                         <td colspan="2">{_format_pairs_pills(gold)}</td>
                     </tr>
                     {''.join(model_rows)}
                 </tbody>
-            </table>
+            </table></div>
         </div>
         """
     )

@@ -1,0 +1,28 @@
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#3055CA"
+backgroundColor = "#F6F8FC"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#142540"
+linkColor = "#244ABA"
+codeTextColor = "#234653"
+codeBackgroundColor = "#EAF1F2"
+borderColor = "#C7D2E4"
+showWidgetBorder = true
+showSidebarBorder = false
+baseRadius = "10px"
+buttonRadius = "9px"
+paddingTop = "0.5rem"
+headingFontSizes = ["32px", "26px", "22px", "19px", "17px", "16px"]
+headingFontWeights = [650, 600, 600, 600, 600, 600]
+
+[theme.sidebar]
+backgroundColor = "#12213D"
+secondaryBackgroundColor = "#213457"
+textColor = "#F4F7FF"
+primaryColor = "#89ACFF"
+borderColor = "#506486"
+paddingTop = "0.5rem"
